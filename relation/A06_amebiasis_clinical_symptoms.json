@@ -1,0 +1,669 @@
+{
+  "disease_name": "amebiasis",
+  "clinical_symptoms": [
+    {
+      "name": "asymptomatic",
+      "description": "Most people with amebiasis are asymptomatic but chronically pass cysts in stools.",
+      "importance_score": 0.5,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Most people with amebiasis are asymptomatic but chronically pass cysts in stools."
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "",
+          "prompt8_Phenotype": "Asymptomatic",
+          "prompt8_quote": "asymptomatic",
+          "prompt9_original_term": "Asymptomatic",
+          "prompt9_hpo_term": "Asymptomatic",
+          "query_used_for_embedding": "Asymptomatic"
+        }
+      ],
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Parasites present on wet mount of stool",
+      "description": "Most people with amebiasis are asymptomatic but chronically pass cysts in stools.",
+      "importance_score": 0.5,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Most people with amebiasis are asymptomatic but chronically pass cysts in stools."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Parasites present on wet mount of stool|HP:0034865",
+      "hpo_ids": [
+        "HP:0034865"
+      ],
+      "hpo_match_score": 0.9438515305519104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Passing cysts in stools",
+        "prompt8_quote": "chronically pass cysts in stools",
+        "prompt9_original_term": "Passing cysts in stools",
+        "prompt9_hpo_term": "Parasites in stool",
+        "query_used_for_embedding": "Parasites in stool"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Intermittent diarrhea",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Intermittent diarrhea and constipation"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Intermittent diarrhea|HP:0002254",
+      "hpo_ids": [
+        "HP:0002254"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002014",
+        "prompt8_Phenotype": "Intermittent diarrhea",
+        "prompt8_quote": "Intermittent diarrhea",
+        "prompt9_original_term": "Intermittent diarrhea",
+        "prompt9_hpo_term": "Intermittent diarrhea",
+        "query_used_for_embedding": "Intermittent diarrhea"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Constipation",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Intermittent diarrhea and constipation"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Constipation|HP:0002019",
+      "hpo_ids": [
+        "HP:0002019"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002019",
+        "prompt8_Phenotype": "Constipation",
+        "prompt8_quote": "constipation",
+        "prompt9_original_term": "Constipation",
+        "prompt9_hpo_term": "Constipation",
+        "query_used_for_embedding": "Constipation"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Flatulence",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Flatulence"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Flatulence|HP:0033589",
+      "hpo_ids": [
+        "HP:0033589"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002039",
+        "prompt8_Phenotype": "Flatulence",
+        "prompt8_quote": "Flatulence",
+        "prompt9_original_term": "Flatulence",
+        "prompt9_hpo_term": "Flatulence",
+        "query_used_for_embedding": "Flatulence"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Abdominal cramps",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Cramping abdominal pain"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Abdominal cramps|HP:0032155",
+      "hpo_ids": [
+        "HP:0032155"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002027",
+        "prompt8_Phenotype": "Cramping abdominal pain",
+        "prompt8_quote": "Cramping abdominal pain",
+        "prompt9_original_term": "Cramping abdominal pain",
+        "prompt9_hpo_term": "Abdominal cramps",
+        "query_used_for_embedding": "Abdominal cramps"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Hematochezia",
+      "description": "Tenderness over the liver or ascending colon and fever may occur, and stools may contain mucus and blood.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Tenderness over the liver or ascending colon and fever may occur"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Hematochezia|HP:0002573",
+      "hpo_ids": [
+        "HP:0002573"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002573",
+        "prompt8_Phenotype": "Blood in stool",
+        "prompt8_quote": "stools may contain mucus and blood.",
+        "prompt9_original_term": "Blood in stool",
+        "prompt9_hpo_term": "Hematochezia",
+        "query_used_for_embedding": "Hematochezia"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Fever",
+      "description": "Tenderness over the liver or ascending colon and fever may occur, and stools may contain mucus and blood.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Tenderness over the liver or ascending colon and fever may occur"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Fever|HP:0001945",
+      "hpo_ids": [
+        "HP:0001945"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001945",
+        "prompt8_Phenotype": "Fever",
+        "prompt8_quote": "fever",
+        "prompt9_original_term": "Fever",
+        "prompt9_hpo_term": "Fever",
+        "query_used_for_embedding": "Fever"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Abdominal pain",
+      "description": "Tenderness over the liver or ascending colon and fever may occur, and stools may contain mucus and blood.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Tenderness over the liver or ascending colon and fever may occur"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Abdominal pain|HP:0002027",
+      "hpo_ids": [
+        "HP:0002027"
+      ],
+      "hpo_match_score": 0.9294648170471191,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002027",
+        "prompt8_Phenotype": "Tenderness over the liver or ascending colon",
+        "prompt8_quote": "Tenderness over the liver or ascending colon",
+        "prompt9_original_term": "Tenderness over the liver or ascending colon",
+        "prompt9_hpo_term": "Abdominal tenderness",
+        "query_used_for_embedding": "Abdominal tenderness"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Mucus in stool",
+      "description": "Tenderness over the liver or ascending colon and fever may occur, and stools may contain mucus and blood.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Tenderness over the liver or ascending colon and fever may occur"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Mucus in stool|HP:6000686",
+      "hpo_ids": [
+        "HP:6000686"
+      ],
+      "hpo_match_score": 0.9293115139007568,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0012223",
+        "prompt8_Phenotype": "Mucus in stool",
+        "prompt8_quote": "stools may contain mucus and blood.",
+        "prompt9_original_term": "Mucus in stool",
+        "prompt9_hpo_term": "Mucoid stools",
+        "query_used_for_embedding": "Mucoid stools"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Diarrhea",
+      "description": "episodes of frequent semiliquid stools that often contain blood, mucus, and live trophozoites.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "episodes of frequent semiliquid stools that often contain blood, mucus, and live trophozoites."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Diarrhea|HP:0002014",
+      "hpo_ids": [
+        "HP:0002014"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002014",
+        "prompt8_Phenotype": "Frequent semiliquid stools",
+        "prompt8_quote": "frequent semiliquid stools",
+        "prompt9_original_term": "Frequent semiliquid stools",
+        "prompt9_hpo_term": "Diarrhea",
+        "query_used_for_embedding": "Diarrhea"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Tender",
+      "description": "Abdominal findings range from mild tenderness to frank abdominal pain",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Abdominal findings range from mild tenderness to frank abdominal pain"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Tender|HP:0025283",
+      "hpo_ids": [
+        "HP:0025283"
+      ],
+      "hpo_match_score": 0.9578882455825806,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0025642",
+        "prompt8_Phenotype": "mild tenderness",
+        "prompt8_quote": "mild tenderness",
+        "prompt9_original_term": "mild tenderness",
+        "prompt9_hpo_term": "Tenderness",
+        "query_used_for_embedding": "Tenderness"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "toxic systemic symptoms",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "toxic systemic symptoms"
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "HP:0031240",
+          "prompt8_Phenotype": "Toxic systemic symptoms",
+          "prompt8_quote": "toxic systemic symptoms",
+          "prompt9_original_term": "Toxic systemic symptoms",
+          "prompt9_hpo_term": "Systemic toxicity",
+          "query_used_for_embedding": "Systemic toxicity"
+        }
+      ],
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Cachexia",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "but emaciation and anemia may develop."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Cachexia|HP:0004326",
+      "hpo_ids": [
+        "HP:0004326"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0004323",
+        "prompt8_Phenotype": "Emaciation",
+        "prompt8_quote": "emaciation",
+        "prompt9_original_term": "Emaciation",
+        "prompt9_hpo_term": "Cachexia",
+        "query_used_for_embedding": "Cachexia"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Anemia",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "emaciation and anemia may develop."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Anemia|HP:0001903",
+      "hpo_ids": [
+        "HP:0001903"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001903",
+        "prompt8_Phenotype": "Anemia",
+        "prompt8_quote": "anemia",
+        "prompt9_original_term": "Anemia",
+        "prompt9_hpo_term": "Anemia",
+        "query_used_for_embedding": "Anemia"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Weight loss",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "flatulence, and weight loss."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Weight loss|HP:0001824",
+      "hpo_ids": [
+        "HP:0001824"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001824",
+        "prompt8_Phenotype": "Weight loss",
+        "prompt8_quote": "weight loss",
+        "prompt9_original_term": "Weight loss",
+        "prompt9_hpo_term": "Weight loss",
+        "query_used_for_embedding": "Weight loss"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "pain or discomfort over the liver",
+      "description": "which is occasionally referred to the right shoulder",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Symptoms include pain or discomfort over the liver, which is occasionally referred to the right shoulder"
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "HP:0030837",
+          "prompt8_Phenotype": "Pain over the liver",
+          "prompt8_quote": "pain or discomfort over the liver",
+          "prompt9_original_term": "Pain over the liver",
+          "prompt9_hpo_term": "Right upper quadrant abdominal pain",
+          "query_used_for_embedding": "Right upper quadrant abdominal pain"
+        }
+      ],
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Shoulder pain",
+      "description": "which is occasionally referred to the right shoulder",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Symptoms include pain or discomfort over the liver, which is occasionally referred to the right shoulder"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Shoulder pain|HP:0030834",
+      "hpo_ids": [
+        "HP:0030834"
+      ],
+      "hpo_match_score": 0.8825526833534241,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002807",
+        "prompt8_Phenotype": "Pain referred to the right shoulder",
+        "prompt8_quote": "referred to the right shoulder",
+        "prompt9_original_term": "Pain referred to the right shoulder",
+        "prompt9_hpo_term": "Right shoulder pain",
+        "query_used_for_embedding": "Right shoulder pain"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Intermittent fever",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "as well as intermittent fever, sweats, chills, nausea, vomiting, weakness, and weight loss."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Intermittent fever|HP:0001954",
+      "hpo_ids": [
+        "HP:0001954"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0030930",
+        "prompt8_Phenotype": "Intermittent fever",
+        "prompt8_quote": "intermittent fever",
+        "prompt9_original_term": "Intermittent fever",
+        "prompt9_hpo_term": "Intermittent fever",
+        "query_used_for_embedding": "Intermittent fever"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Nausea",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "nausea, vomiting, weakness, and weight loss."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Nausea|HP:0002018",
+      "hpo_ids": [
+        "HP:0002018"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002017",
+        "prompt8_Phenotype": "Nausea",
+        "prompt8_quote": "nausea",
+        "prompt9_original_term": "Nausea",
+        "prompt9_hpo_term": "Nausea",
+        "query_used_for_embedding": "Nausea"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Vomiting",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "nausea, vomiting, weakness, and weight loss."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Vomiting|HP:0002013",
+      "hpo_ids": [
+        "HP:0002013"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002013",
+        "prompt8_Phenotype": "vomiting",
+        "prompt8_quote": "vomiting",
+        "prompt9_original_term": "vomiting",
+        "prompt9_hpo_term": "Vomiting",
+        "query_used_for_embedding": "Vomiting"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Muscle weakness",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "vomiting, weakness, and weight loss."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Muscle weakness|HP:0001324",
+      "hpo_ids": [
+        "HP:0001324"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Weakness",
+        "prompt8_quote": "weakness",
+        "prompt9_original_term": "Weakness",
+        "prompt9_hpo_term": "Muscle weakness",
+        "query_used_for_embedding": "Muscle weakness"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "Jaundice",
+      "description": "Jaundice is unusual and low grade when present.",
+      "importance_score": 0.4,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Jaundice is unusual and low grade when present."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Jaundice|HP:0000952",
+      "hpo_ids": [
+        "HP:0000952"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000952",
+        "prompt8_Phenotype": "Jaundice",
+        "prompt8_quote": "jaundice",
+        "prompt9_original_term": "Jaundice",
+        "prompt9_hpo_term": "Jaundice",
+        "query_used_for_embedding": "Jaundice"
+      },
+      "icd10_code": "A06",
+      "data_source": "msd"
+    },
+    {
+      "name": "skin lesions",
+      "description": "especially around the perineum and buttocks in chronic infection, and may also occur in traumatic or operative wounds.",
+      "importance_score": 0.5,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Skin lesions are occasionally observed, especially around the perineum and buttocks in chronic infection"
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "HP:0200042",
+          "prompt8_Phenotype": "Skin lesions around the perineum and buttocks",
+          "prompt8_quote": "skin lesions\nespecially around the perineum and buttocks",
+          "prompt9_original_term": "Skin lesions around the perineum and buttocks",
+          "prompt9_hpo_term": "Perineal skin lesions",
+          "query_used_for_embedding": "Perineal skin lesions"
+        }
+      ],
+      "icd10_code": "A06",
+      "data_source": "msd"
+    }
+  ]
+}

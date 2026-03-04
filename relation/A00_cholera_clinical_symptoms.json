@@ -1,0 +1,283 @@
+{
+  "disease_name": "cholera",
+  "clinical_symptoms": [
+    {
+      "name": "Diarrhea",
+      "description": "Abrupt, painless, watery diarrhea",
+      "importance_score": 0.95,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Abrupt, painless, watery diarrhea and vomiting are usually the initial symptoms."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Diarrhea|HP:0002014",
+      "hpo_ids": [
+        "HP:0002014"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Painless diarrhea",
+        "prompt8_quote": "painless, watery diarrhea",
+        "prompt9_original_term": "Painless diarrhea",
+        "prompt9_hpo_term": "Diarrhea",
+        "query_used_for_embedding": "Diarrhea"
+      },
+      "icd10_code": "A00",
+      "data_source": "msd"
+    },
+    {
+      "name": "Vomiting",
+      "description": null,
+      "importance_score": 0.85,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Abrupt, painless, watery diarrhea and vomiting are usually the initial symptoms."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Vomiting|HP:0002013",
+      "hpo_ids": [
+        "HP:0002013"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002013",
+        "prompt8_Phenotype": "vomiting",
+        "prompt8_quote": "vomiting",
+        "prompt9_original_term": "vomiting",
+        "prompt9_hpo_term": "Vomiting",
+        "query_used_for_embedding": "Vomiting"
+      },
+      "icd10_code": "A00",
+      "data_source": "msd"
+    },
+    {
+      "name": "rice-water stool",
+      "description": "stools consist of white liquid void of fecal material",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Often, stools consist of white liquid void of fecal material (rice-water stool)."
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "HP:0032014",
+          "prompt8_Phenotype": "rice-water stool",
+          "prompt8_quote": "rice-water stool",
+          "prompt9_original_term": "rice-water stool",
+          "prompt9_hpo_term": "Rice-water stools",
+          "query_used_for_embedding": "Rice-water stools"
+        }
+      ],
+      "icd10_code": "A00",
+      "data_source": "msd"
+    },
+    {
+      "name": "Acholic stools",
+      "description": "stools consist of white liquid void of fecal material",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Often, stools consist of white liquid void of fecal material (rice-water stool)."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Acholic stools|HP:0011985",
+      "hpo_ids": [
+        "HP:0011985"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0003781",
+        "prompt8_Phenotype": "white liquid stools",
+        "prompt8_quote": "stools consist of white liquid void of fecal material",
+        "prompt9_original_term": "white liquid stools",
+        "prompt9_hpo_term": "Acholic stools",
+        "query_used_for_embedding": "Acholic stools"
+      },
+      "icd10_code": "A00",
+      "data_source": "msd"
+    },
+    {
+      "name": "Polydipsia",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "The resultant severe water and electrolyte depletion leads to intense thirst"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Polydipsia|HP:0001959",
+      "hpo_ids": [
+        "HP:0001959"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001959",
+        "prompt8_Phenotype": "intense thirst",
+        "prompt8_quote": "intense thirst",
+        "prompt9_original_term": "intense thirst",
+        "prompt9_hpo_term": "Polydipsia",
+        "query_used_for_embedding": "Polydipsia"
+      },
+      "icd10_code": "A00",
+      "data_source": "msd"
+    },
+    {
+      "name": "Oliguria",
+      "description": null,
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "The resultant severe water and electrolyte depletion leads to intense thirst, oliguria"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Oliguria|HP:0100520",
+      "hpo_ids": [
+        "HP:0100520"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000107",
+        "prompt8_Phenotype": "oliguria",
+        "prompt8_quote": "oliguria",
+        "prompt9_original_term": "oliguria",
+        "prompt9_hpo_term": "Oliguria",
+        "query_used_for_embedding": "Oliguria"
+      },
+      "icd10_code": "A00",
+      "data_source": "msd"
+    },
+    {
+      "name": "Muscle cramps",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "The resultant severe water and electrolyte depletion leads to intense thirst, oliguria, muscle cramps"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Muscle cramps|HP:0003394",
+      "hpo_ids": [
+        "HP:0003394"
+      ],
+      "hpo_match_score": 0.9814961552619934,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0003394",
+        "prompt8_Phenotype": "Muscle cramps",
+        "prompt8_quote": "muscle cramps",
+        "prompt9_original_term": "Muscle cramps",
+        "prompt9_hpo_term": "Muscle cramp",
+        "query_used_for_embedding": "Muscle cramp"
+      },
+      "icd10_code": "A00",
+      "data_source": "msd"
+    },
+    {
+      "name": "Muscular weakness",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "muscle cramps, weakness, and marked loss of tissue turgor"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Muscular weakness|HP:0001324",
+      "hpo_ids": [
+        "HP:0001324"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0003327",
+        "prompt8_Phenotype": "weakness",
+        "prompt8_quote": "weakness",
+        "prompt9_original_term": "weakness",
+        "prompt9_hpo_term": "Muscular weakness",
+        "query_used_for_embedding": "Muscular weakness"
+      },
+      "icd10_code": "A00",
+      "data_source": "msd"
+    },
+    {
+      "name": "Enophthalmos",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "marked loss of tissue turgor, with sunken eyes and wrinkling of skin on the fingers."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Enophthalmos|HP:0000490",
+      "hpo_ids": [
+        "HP:0000490"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000622",
+        "prompt8_Phenotype": "Sunken eyes",
+        "prompt8_quote": "sunken eyes",
+        "prompt9_original_term": "Sunken eyes",
+        "prompt9_hpo_term": "Enophthalmos",
+        "query_used_for_embedding": "Enophthalmos"
+      },
+      "icd10_code": "A00",
+      "data_source": "msd"
+    },
+    {
+      "name": "Wrinkled skin",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "sunken eyes and wrinkling of skin on the fingers."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Wrinkled skin|HP:0100678",
+      "hpo_ids": [
+        "HP:0100678"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000978",
+        "prompt8_Phenotype": "Wrinkling of skin on the fingers",
+        "prompt8_quote": "wrinkling of skin on the fingers",
+        "prompt9_original_term": "Wrinkling of skin on the fingers",
+        "prompt9_hpo_term": "Wrinkled skin",
+        "query_used_for_embedding": "Wrinkled skin"
+      },
+      "icd10_code": "A00",
+      "data_source": "msd"
+    }
+  ]
+}

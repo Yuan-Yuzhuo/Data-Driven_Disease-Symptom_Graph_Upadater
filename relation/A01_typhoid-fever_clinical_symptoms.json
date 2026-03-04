@@ -1,0 +1,404 @@
+{
+  "disease_name": "typhoid-fever",
+  "clinical_symptoms": [
+    {
+      "name": "Fever",
+      "description": "Onset is usually gradual, with fever; the temperature rises in steps over 2 to 3 days, remains elevated (usually 39.4 to 40 ° C) for another 10 to 14 days",
+      "importance_score": 0.95,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Onset is usually gradual, with fever, headache, arthralgia, pharyngitis, constipation, anorexia, and abdominal pain and tenderness.",
+          "the temperature rises in steps over 2 to 3 days, remains elevated (usually 39.4 to 40 ° C) for another 10 to 14 days"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Fever|HP:0001945",
+      "hpo_ids": [
+        "HP:0001945"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001945",
+        "prompt8_Phenotype": "Fever",
+        "prompt8_quote": "fever",
+        "prompt9_original_term": "Fever",
+        "prompt9_hpo_term": "Fever",
+        "query_used_for_embedding": "Fever"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Headache",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Onset is usually gradual, with fever, headache, arthralgia, pharyngitis, constipation, anorexia, and abdominal pain and tenderness."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Headache|HP:0002315",
+      "hpo_ids": [
+        "HP:0002315"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002315",
+        "prompt8_Phenotype": "headache",
+        "prompt8_quote": "headache",
+        "prompt9_original_term": "headache",
+        "prompt9_hpo_term": "Headache",
+        "query_used_for_embedding": "Headache"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Abdominal pain",
+      "description": null,
+      "importance_score": 0.85,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Onset is usually gradual, with fever, headache, arthralgia, pharyngitis, constipation, anorexia, and abdominal pain and tenderness."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Abdominal pain|HP:0002027",
+      "hpo_ids": [
+        "HP:0002027"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002027",
+        "prompt8_Phenotype": "abdominal pain",
+        "prompt8_quote": "abdominal pain",
+        "prompt9_original_term": "abdominal pain",
+        "prompt9_hpo_term": "Abdominal pain",
+        "query_used_for_embedding": "Abdominal pain"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Tender",
+      "description": null,
+      "importance_score": 0.85,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Onset is usually gradual, with fever, headache, arthralgia, pharyngitis, constipation, anorexia, and abdominal pain and tenderness."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Tender|HP:0025283",
+      "hpo_ids": [
+        "HP:0025283"
+      ],
+      "hpo_match_score": 0.8066610097885132,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "tenderness",
+        "prompt8_quote": "tenderness",
+        "prompt9_original_term": "tenderness",
+        "prompt9_hpo_term": "Pain on palpation",
+        "query_used_for_embedding": "Pain on palpation"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Prostration",
+      "description": "Prolonged fever is often accompanied by relative bradycardia and prostration.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Prolonged fever is often accompanied by relative bradycardia and prostration."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Prostration|HP:0025406",
+      "hpo_ids": [
+        "HP:0025406"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Prostration",
+        "prompt8_quote": "prostration",
+        "prompt9_original_term": "Prostration",
+        "prompt9_hpo_term": "Prostration",
+        "query_used_for_embedding": "Prostration"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Bradycardia",
+      "description": "Prolonged fever is often accompanied by relative bradycardia and prostration.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Prolonged fever is often accompanied by relative bradycardia and prostration."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Bradycardia|HP:0001662",
+      "hpo_ids": [
+        "HP:0001662"
+      ],
+      "hpo_match_score": 0.913625180721283,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001662",
+        "prompt8_Phenotype": "Relative bradycardia",
+        "prompt8_quote": "relative bradycardia",
+        "prompt9_original_term": "Relative bradycardia",
+        "prompt9_hpo_term": "Relative bradycardia",
+        "query_used_for_embedding": "Relative bradycardia"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Delirium",
+      "description": "Central nervous system symptoms such as delirium, stupor, or coma occur in severe cases.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Central nervous system symptoms such as delirium, stupor, or coma occur in severe cases."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Delirium|HP:0031258",
+      "hpo_ids": [
+        "HP:0031258"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001289",
+        "prompt8_Phenotype": "Delirium",
+        "prompt8_quote": "delirium",
+        "prompt9_original_term": "Delirium",
+        "prompt9_hpo_term": "Delirium",
+        "query_used_for_embedding": "Delirium"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Stupor",
+      "description": "Central nervous system symptoms such as delirium, stupor, or coma occur in severe cases.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Central nervous system symptoms such as delirium, stupor, or coma occur in severe cases."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Stupor|HP:0001259",
+      "hpo_ids": [
+        "HP:0001259"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001259",
+        "prompt8_Phenotype": "Stupor",
+        "prompt8_quote": "stupor",
+        "prompt9_original_term": "Stupor",
+        "prompt9_hpo_term": "Stupor",
+        "query_used_for_embedding": "Stupor"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "rose spots",
+      "description": "discrete, pink, blanching lesions (rose spots) in crops on the chest and abdomen during the second week and resolve in 2 to 5 days",
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "5 to 30% of patients may have discrete, pink, blanching lesions (rose spots) in crops on the chest and abdomen during the second week and resolve in 2 to 5 days."
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "",
+          "prompt8_Phenotype": "Rose spots",
+          "prompt8_quote": "rose spots",
+          "prompt9_original_term": "Rose spots",
+          "prompt9_hpo_term": "Rose spots",
+          "query_used_for_embedding": "Rose spots"
+        },
+        {
+          "prompt8_HPO_hint": "",
+          "prompt8_Phenotype": "Skin lesions on the chest and abdomen",
+          "prompt8_quote": "on the chest and abdomen",
+          "prompt9_original_term": "Skin lesions on the chest and abdomen",
+          "prompt9_hpo_term": "Abnormality of the skin of the trunk",
+          "query_used_for_embedding": "Abnormality of the skin of the trunk"
+        }
+      ],
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Erythema",
+      "description": "discrete, pink, blanching lesions (rose spots) in crops on the chest and abdomen during the second week and resolve in 2 to 5 days",
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "5 to 30% of patients may have discrete, pink, blanching lesions (rose spots) in crops on the chest and abdomen during the second week and resolve in 2 to 5 days."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Erythema|HP:0010783",
+      "hpo_ids": [
+        "HP:0010783"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Discrete, pink, blanching lesions",
+        "prompt8_quote": "discrete, pink, blanching lesions (rose spots) in crops on the chest and abdomen",
+        "prompt9_original_term": "Discrete, pink, blanching lesions",
+        "prompt9_hpo_term": "Erythema",
+        "query_used_for_embedding": "Erythema"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Localised skin lesion",
+      "description": "discrete, pink, blanching lesions (rose spots) in crops on the chest and abdomen during the second week and resolve in 2 to 5 days",
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "5 to 30% of patients may have discrete, pink, blanching lesions (rose spots) in crops on the chest and abdomen during the second week and resolve in 2 to 5 days."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Localised skin lesion|HP:0011355",
+      "hpo_ids": [
+        "HP:0011355"
+      ],
+      "hpo_match_score": 0.8041749000549316,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Skin lesions resolving in 2 to 5 days",
+        "prompt8_quote": "resolve in 2 to 5 days",
+        "prompt9_original_term": "Skin lesions resolving in 2 to 5 days",
+        "prompt9_hpo_term": "Transient skin lesions",
+        "query_used_for_embedding": "Transient skin lesions"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Splenomegaly",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Splenomegaly, leukopenia, anemia, liver function abnormalities, proteinuria, and a mild consumption coagulopathy are common."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Splenomegaly|HP:0001744",
+      "hpo_ids": [
+        "HP:0001744"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001744",
+        "prompt8_Phenotype": "Splenomegaly",
+        "prompt8_quote": "Splenomegaly",
+        "prompt9_original_term": "Splenomegaly",
+        "prompt9_hpo_term": "Splenomegaly",
+        "query_used_for_embedding": "Splenomegaly"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Diarrhea",
+      "description": "Late in the disease, when intestinal lesions are most prominent, florid diarrhea may occur, and the stool may contain blood",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Late in the disease, when intestinal lesions are most prominent, florid diarrhea may occur, and the stool may contain blood"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Diarrhea|HP:0002014",
+      "hpo_ids": [
+        "HP:0002014"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002014",
+        "prompt8_Phenotype": "Diarrhea",
+        "prompt8_quote": "diarrhea",
+        "prompt9_original_term": "Diarrhea",
+        "prompt9_hpo_term": "Diarrhea",
+        "query_used_for_embedding": "Diarrhea"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    },
+    {
+      "name": "Hematochezia",
+      "description": "Late in the disease, when intestinal lesions are most prominent, florid diarrhea may occur, and the stool may contain blood",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Late in the disease, when intestinal lesions are most prominent, florid diarrhea may occur, and the stool may contain blood"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Hematochezia|HP:0002573",
+      "hpo_ids": [
+        "HP:0002573"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002573",
+        "prompt8_Phenotype": "Blood in stool",
+        "prompt8_quote": "the stool may contain blood",
+        "prompt9_original_term": "Blood in stool",
+        "prompt9_hpo_term": "Hematochezia",
+        "query_used_for_embedding": "Hematochezia"
+      },
+      "icd10_code": "A01",
+      "data_source": "msd"
+    }
+  ]
+}

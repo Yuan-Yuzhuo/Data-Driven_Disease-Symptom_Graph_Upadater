@@ -1,0 +1,339 @@
+{
+  "disease_name": "shigellosis",
+  "clinical_symptoms": [
+    {
+      "name": "Diarrhoea",
+      "description": "The most common presentation, watery diarrhea, is indistinguishable from other bacterial, viral, and protozoan infections that induce secretory activity of intestinal epithelial cells.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "The most common presentation, watery diarrhea, is indistinguishable from other bacterial, viral, and protozoan infections that induce secretory activity of intestinal epithelial cells."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Diarrhoea|HP:0002014",
+      "hpo_ids": [
+        "HP:0002014"
+      ],
+      "hpo_match_score": 0.9005417823791504,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002015",
+        "prompt8_Phenotype": "Watery diarrhea",
+        "prompt8_quote": "watery diarrhea",
+        "prompt9_original_term": "Watery diarrhea",
+        "prompt9_hpo_term": "Watery diarrhea",
+        "query_used_for_embedding": "Watery diarrhea"
+      },
+      "icd10_code": "A03",
+      "data_source": "msd"
+    },
+    {
+      "name": "Fever",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Fever may be present."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Fever|HP:0001945",
+      "hpo_ids": [
+        "HP:0001945"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001945",
+        "prompt8_Phenotype": "Fever",
+        "prompt8_quote": "Fever",
+        "prompt9_original_term": "Fever",
+        "prompt9_hpo_term": "Fever",
+        "query_used_for_embedding": "Fever"
+      },
+      "icd10_code": "A03",
+      "data_source": "msd"
+    },
+    {
+      "name": "Abdominal pain",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Episodes of gripping abdominal pain"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Abdominal pain|HP:0002027",
+      "hpo_ids": [
+        "HP:0002027"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002027",
+        "prompt8_Phenotype": "Abdominal pain",
+        "prompt8_quote": "gripping abdominal pain",
+        "prompt9_original_term": "Abdominal pain",
+        "prompt9_hpo_term": "Abdominal pain",
+        "query_used_for_embedding": "Abdominal pain"
+      },
+      "icd10_code": "A03",
+      "data_source": "msd"
+    },
+    {
+      "name": "Tenesmus",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Urgency to defecate (tenesmus)"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Tenesmus|HP:0012702",
+      "hpo_ids": [
+        "HP:0012702"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002039",
+        "prompt8_Phenotype": "Tenesmus",
+        "prompt8_quote": "tenesmus",
+        "prompt9_original_term": "Tenesmus",
+        "prompt9_hpo_term": "Tenesmus",
+        "query_used_for_embedding": "Tenesmus"
+      },
+      "icd10_code": "A03",
+      "data_source": "msd"
+    },
+    {
+      "name": "Painful defecation",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Passage of formed feces that temporarily relieves the pain"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Painful defecation|HP:6000222",
+      "hpo_ids": [
+        "HP:6000222"
+      ],
+      "hpo_match_score": 0.8784644603729248,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Pain temporarily relieved by passage of formed feces",
+        "prompt8_quote": "Passage of formed feces that temporarily relieves the pain",
+        "prompt9_original_term": "Pain temporarily relieved by passage of formed feces",
+        "prompt9_hpo_term": "Abdominal pain relieved by defecation",
+        "query_used_for_embedding": "Abdominal pain relieved by defecation"
+      },
+      "icd10_code": "A03",
+      "data_source": "msd"
+    },
+    {
+      "name": "soft or liquid stools containing mucus, pus, and often blood",
+      "description": null,
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Diarrhea becomes marked, with soft or liquid stools containing mucus, pus, and often blood."
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "HP:0031457",
+          "prompt8_Phenotype": "Pus in stool",
+          "prompt8_quote": "pus",
+          "prompt9_original_term": "Pus in stool",
+          "prompt9_hpo_term": "Pus in stool",
+          "query_used_for_embedding": "Pus in stool"
+        }
+      ],
+      "icd10_code": "A03",
+      "data_source": "msd"
+    },
+    {
+      "name": "Mucus in stool",
+      "description": null,
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Diarrhea becomes marked, with soft or liquid stools containing mucus, pus, and often blood."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Mucus in stool|HP:6000686",
+      "hpo_ids": [
+        "HP:6000686"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0031391",
+        "prompt8_Phenotype": "Mucus in stool",
+        "prompt8_quote": "mucus",
+        "prompt9_original_term": "Mucus in stool",
+        "prompt9_hpo_term": "Mucus in stool",
+        "query_used_for_embedding": "Mucus in stool"
+      },
+      "icd10_code": "A03",
+      "data_source": "msd"
+    },
+    {
+      "name": "Hematochezia",
+      "description": null,
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Diarrhea becomes marked, with soft or liquid stools containing mucus, pus, and often blood."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Hematochezia|HP:0002573",
+      "hpo_ids": [
+        "HP:0002573"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002573",
+        "prompt8_Phenotype": "Blood in stool",
+        "prompt8_quote": "blood",
+        "prompt9_original_term": "Blood in stool",
+        "prompt9_hpo_term": "Hematochezia",
+        "query_used_for_embedding": "Hematochezia"
+      },
+      "icd10_code": "A03",
+      "data_source": "msd"
+    },
+    {
+      "name": "Vomiting",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "The patient may vomit and rapidly become dehydrated."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Vomiting|HP:0002013",
+      "hpo_ids": [
+        "HP:0002013"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002013",
+        "prompt8_Phenotype": "Vomiting",
+        "prompt8_quote": "vomit",
+        "prompt9_original_term": "Vomiting",
+        "prompt9_hpo_term": "Vomiting",
+        "query_used_for_embedding": "Vomiting"
+      },
+      "icd10_code": "A03",
+      "data_source": "msd"
+    },
+    {
+      "name": "Delirium",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Infection may manifest as delirium, seizures, and coma but with little or no diarrhea."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Delirium|HP:0031258",
+      "hpo_ids": [
+        "HP:0031258"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001289",
+        "prompt8_Phenotype": "Delirium",
+        "prompt8_quote": "delirium",
+        "prompt9_original_term": "Delirium",
+        "prompt9_hpo_term": "Delirium",
+        "query_used_for_embedding": "Delirium"
+      },
+      "icd10_code": "A03",
+      "data_source": "msd"
+    },
+    {
+      "name": "Seizure",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Infection may manifest as delirium, seizures, and coma but with little or no diarrhea."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Seizure|HP:0001250",
+      "hpo_ids": [
+        "HP:0001250"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001250",
+        "prompt8_Phenotype": "Seizures",
+        "prompt8_quote": "seizures",
+        "prompt9_original_term": "Seizures",
+        "prompt9_hpo_term": "Seizure",
+        "query_used_for_embedding": "Seizure"
+      },
+      "icd10_code": "A03",
+      "data_source": "msd"
+    },
+    {
+      "name": "Coma",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Infection may manifest as delirium, seizures, and coma but with little or no diarrhea."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Coma|HP:0001259",
+      "hpo_ids": [
+        "HP:0001259"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001259",
+        "prompt8_Phenotype": "Coma",
+        "prompt8_quote": "coma",
+        "prompt9_original_term": "Coma",
+        "prompt9_hpo_term": "Coma",
+        "query_used_for_embedding": "Coma"
+      },
+      "icd10_code": "A03",
+      "data_source": "msd"
+    }
+  ]
+}

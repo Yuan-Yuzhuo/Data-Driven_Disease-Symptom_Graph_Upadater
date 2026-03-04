@@ -1,0 +1,372 @@
+{
+  "disease_name": "brucellosis",
+  "clinical_symptoms": [
+    {
+      "name": "Chills",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Onset may be sudden, with chills and fever"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Chills|HP:0025143",
+      "hpo_ids": [
+        "HP:0025143"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0025143",
+        "prompt8_Phenotype": "Chills",
+        "prompt8_quote": "chills",
+        "prompt9_original_term": "Chills",
+        "prompt9_hpo_term": "Chills",
+        "query_used_for_embedding": "Chills"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Intermittent fever",
+      "description": "intermittent fever persists for 1 to 5 weeks, followed by a 2- to 14-day remission",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "chills and fever",
+          "Typically, intermittent fever persists for 1 to 5 weeks, followed by a 2- to 14-day remission"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Intermittent fever|HP:0001954",
+      "hpo_ids": [
+        "HP:0001954"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001954",
+        "prompt8_Phenotype": "Intermittent fever",
+        "prompt8_quote": "intermittent fever persists for 1 to 5 weeks",
+        "prompt9_original_term": "Intermittent fever",
+        "prompt9_hpo_term": "Intermittent fever",
+        "query_used_for_embedding": "Intermittent fever"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Fever",
+      "description": "intermittent fever persists for 1 to 5 weeks, followed by a 2- to 14-day remission",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "chills and fever",
+          "Typically, intermittent fever persists for 1 to 5 weeks, followed by a 2- to 14-day remission"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Fever|HP:0001945",
+      "hpo_ids": [
+        "HP:0001945"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001945",
+        "prompt8_Phenotype": "Fever",
+        "prompt8_quote": "fever",
+        "prompt9_original_term": "Fever",
+        "prompt9_hpo_term": "Fever",
+        "query_used_for_embedding": "Fever"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Headaches",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "severe headache"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Headaches|HP:0002315",
+      "hpo_ids": [
+        "HP:0002315"
+      ],
+      "hpo_match_score": 0.8108354806900024,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002315",
+        "prompt8_Phenotype": "Severe headache",
+        "prompt8_quote": "severe headache",
+        "prompt9_original_term": "Severe headache",
+        "prompt9_hpo_term": "Severe headache",
+        "query_used_for_embedding": "Severe headache"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Arthralgia",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "joint and low back pain"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Arthralgia|HP:0002829",
+      "hpo_ids": [
+        "HP:0002829"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002829",
+        "prompt8_Phenotype": "Joint pain",
+        "prompt8_quote": "joint pain",
+        "prompt9_original_term": "Joint pain",
+        "prompt9_hpo_term": "Arthralgia",
+        "query_used_for_embedding": "Arthralgia"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Low back pain",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "joint and low back pain"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Low back pain|HP:0003419",
+      "hpo_ids": [
+        "HP:0003419"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0003419",
+        "prompt8_Phenotype": "Low back pain",
+        "prompt8_quote": "low back pain",
+        "prompt9_original_term": "Low back pain",
+        "prompt9_hpo_term": "Low back pain",
+        "query_used_for_embedding": "Low back pain"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Malaise",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "malaise",
+          "mild prodromal malaise"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Malaise|HP:0033834",
+      "hpo_ids": [
+        "HP:0033834"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002354",
+        "prompt8_Phenotype": "malaise",
+        "prompt8_quote": "malaise",
+        "prompt9_original_term": "malaise",
+        "prompt9_hpo_term": "Malaise",
+        "query_used_for_embedding": "Malaise"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Diarrhea",
+      "description": null,
+      "importance_score": 0.4,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "occasionally diarrhea"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Diarrhea|HP:0002014",
+      "hpo_ids": [
+        "HP:0002014"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002014",
+        "prompt8_Phenotype": "Diarrhea",
+        "prompt8_quote": "diarrhea",
+        "prompt9_original_term": "Diarrhea",
+        "prompt9_hpo_term": "Diarrhea",
+        "query_used_for_embedding": "Diarrhea"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Hyperhidrosis",
+      "description": "subsides gradually to normal or near-normal with profuse sweating in the morning",
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "subsides gradually to normal or near-normal with profuse sweating in the morning"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Hyperhidrosis|HP:0000975",
+      "hpo_ids": [
+        "HP:0000975"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000975",
+        "prompt8_Phenotype": "Profuse sweating",
+        "prompt8_quote": "profuse sweating",
+        "prompt9_original_term": "Profuse sweating",
+        "prompt9_hpo_term": "Hyperhidrosis",
+        "query_used_for_embedding": "Hyperhidrosis"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Anorexia",
+      "description": null,
+      "importance_score": 0.5,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "anorexia, weight loss, abdominal and joint pain"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Anorexia|HP:0002039",
+      "hpo_ids": [
+        "HP:0002039"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002039",
+        "prompt8_Phenotype": "Anorexia",
+        "prompt8_quote": "anorexia",
+        "prompt9_original_term": "Anorexia",
+        "prompt9_hpo_term": "Anorexia",
+        "query_used_for_embedding": "Anorexia"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Weight loss",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "weight loss"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Weight loss|HP:0001824",
+      "hpo_ids": [
+        "HP:0001824"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001824",
+        "prompt8_Phenotype": "Weight loss",
+        "prompt8_quote": "weight loss",
+        "prompt9_original_term": "Weight loss",
+        "prompt9_hpo_term": "Weight loss",
+        "query_used_for_embedding": "Weight loss"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Splenomegaly",
+      "description": null,
+      "importance_score": 0.5,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Splenomegaly appears"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Splenomegaly|HP:0001744",
+      "hpo_ids": [
+        "HP:0001744"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001744",
+        "prompt8_Phenotype": "Splenomegaly",
+        "prompt8_quote": "splenomegaly",
+        "prompt9_original_term": "Splenomegaly",
+        "prompt9_hpo_term": "Splenomegaly",
+        "query_used_for_embedding": "Splenomegaly"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    },
+    {
+      "name": "Hepatomegaly",
+      "description": null,
+      "importance_score": 0.5,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Up to 50% of patients have hepatomegaly"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Hepatomegaly|HP:0002240",
+      "hpo_ids": [
+        "HP:0002240"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002240",
+        "prompt8_Phenotype": "Hepatomegaly",
+        "prompt8_quote": "hepatomegaly",
+        "prompt9_original_term": "Hepatomegaly",
+        "prompt9_hpo_term": "Hepatomegaly",
+        "query_used_for_embedding": "Hepatomegaly"
+      },
+      "icd10_code": "A23",
+      "data_source": "msd"
+    }
+  ]
+}

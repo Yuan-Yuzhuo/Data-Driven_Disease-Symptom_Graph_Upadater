@@ -1,0 +1,25 @@
+# Bayesian Knowledge Graph Update System - Dependencies
+
+# Database
+psycopg2-binary>=2.9.9
+
+# Data processing
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Statistical computing
+scipy>=1.11.0
+
+# Fuzzy matching for concept matching
+rapidfuzz>=3.5.0
+
+# LLM API (Gemini via CursorAI using OpenAI SDK)
+openai>=1.3.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+
+# Testing
+pytest>=7.4.0
+pytest-mock>=3.12.0

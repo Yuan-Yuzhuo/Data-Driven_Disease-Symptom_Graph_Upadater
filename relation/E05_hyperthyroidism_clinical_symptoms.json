@@ -1,0 +1,627 @@
+{
+  "disease_name": "hyperthyroidism",
+  "clinical_symptoms": [
+    {
+      "name": "Weight loss",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Losing weight without trying."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Weight loss|HP:0001824",
+      "hpo_ids": [
+        "HP:0001824"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001824",
+        "prompt8_Phenotype": "Unintentional weight loss",
+        "prompt8_quote": "Losing weight without trying",
+        "prompt9_original_term": "Unintentional weight loss",
+        "prompt9_hpo_term": "Weight loss",
+        "query_used_for_embedding": "Weight loss"
+      }
+    },
+    {
+      "name": "Tachycardia",
+      "description": "a condition called tachycardia.",
+      "importance_score": 0.85,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Fast heartbeat, a condition called tachycardia."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Tachycardia|HP:0001649",
+      "hpo_ids": [
+        "HP:0001649"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001649",
+        "prompt8_Phenotype": "Tachycardia",
+        "prompt8_quote": "tachycardia.",
+        "prompt9_original_term": "Tachycardia",
+        "prompt9_hpo_term": "Tachycardia",
+        "query_used_for_embedding": "Tachycardia"
+      }
+    },
+    {
+      "name": "Cardiac arrhythmia",
+      "description": "also called arrhythmia.",
+      "importance_score": 0.85,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Irregular heartbeat, also called arrhythmia."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Cardiac arrhythmia|HP:0011675",
+      "hpo_ids": [
+        "HP:0011675"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0011675",
+        "prompt8_Phenotype": "Arrhythmia",
+        "prompt8_quote": "Irregular heartbeat",
+        "prompt9_original_term": "Arrhythmia",
+        "prompt9_hpo_term": "Cardiac arrhythmia",
+        "query_used_for_embedding": "Cardiac arrhythmia"
+      }
+    },
+    {
+      "name": "Goiter",
+      "description": "sometimes called a goiter, which may appear as a swelling at the base of the neck.",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Enlarged thyroid gland, sometimes called a goiter, which may appear as a swelling at the base of the neck."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Goiter|HP:0000853",
+      "hpo_ids": [
+        "HP:0000853"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000855",
+        "prompt8_Phenotype": "Enlarged thyroid gland",
+        "prompt8_quote": "Enlarged thyroid gland",
+        "prompt9_original_term": "Enlarged thyroid gland",
+        "prompt9_hpo_term": "Goiter",
+        "query_used_for_embedding": "Goiter"
+      }
+    },
+    {
+      "name": "Anterior neck swelling",
+      "description": "sometimes called a goiter, which may appear as a swelling at the base of the neck.",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Enlarged thyroid gland, sometimes called a goiter, which may appear as a swelling at the base of the neck."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Anterior neck swelling|HP:6000176",
+      "hpo_ids": [
+        "HP:6000176"
+      ],
+      "hpo_match_score": 0.9107043147087097,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Swelling at the base of the neck",
+        "prompt8_quote": "a swelling at the base of the neck",
+        "prompt9_original_term": "Swelling at the base of the neck",
+        "prompt9_hpo_term": "Neck swelling",
+        "query_used_for_embedding": "Neck swelling"
+      }
+    },
+    {
+      "name": "Palpitations",
+      "description": "sometimes called heart palpitations.",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Pounding of the heart, sometimes called heart palpitations."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Palpitations|HP:0001962",
+      "hpo_ids": [
+        "HP:0001962"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001962",
+        "prompt8_Phenotype": "Heart palpitations",
+        "prompt8_quote": "heart palpitations",
+        "prompt9_original_term": "Heart palpitations",
+        "prompt9_hpo_term": "Palpitations",
+        "query_used_for_embedding": "Palpitations"
+      }
+    },
+    {
+      "name": "Anxiety",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Nervousness, anxiety and irritability."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Anxiety|HP:0000739",
+      "hpo_ids": [
+        "HP:0000739"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000741",
+        "prompt8_Phenotype": "Nervousness",
+        "prompt8_quote": "Nervousness",
+        "prompt9_original_term": "Nervousness",
+        "prompt9_hpo_term": "Anxiety",
+        "query_used_for_embedding": "Anxiety"
+      }
+    },
+    {
+      "name": "Irritability",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Nervousness, anxiety and irritability."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Irritability|HP:0000737",
+      "hpo_ids": [
+        "HP:0000737"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000737",
+        "prompt8_Phenotype": "Irritability",
+        "prompt8_quote": "irritability",
+        "prompt9_original_term": "Irritability",
+        "prompt9_hpo_term": "Irritability",
+        "query_used_for_embedding": "Irritability"
+      }
+    },
+    {
+      "name": "Tremor",
+      "description": "usually a small trembling in the hands and fingers.",
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Tremor, usually a small trembling in the hands and fingers."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Tremor|HP:0001337",
+      "hpo_ids": [
+        "HP:0001337"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001337",
+        "prompt8_Phenotype": "Tremor",
+        "prompt8_quote": "Tremor",
+        "prompt9_original_term": "Tremor",
+        "prompt9_hpo_term": "Tremor",
+        "query_used_for_embedding": "Tremor"
+      }
+    },
+    {
+      "name": "Hyperphagia",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Increased hunger."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Hyperphagia|HP:0002591",
+      "hpo_ids": [
+        "HP:0002591"
+      ],
+      "hpo_match_score": 1.000000238418579,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002591",
+        "prompt8_Phenotype": "Increased hunger",
+        "prompt8_quote": "Increased hunger",
+        "prompt9_original_term": "Increased hunger",
+        "prompt9_hpo_term": "Hyperphagia",
+        "query_used_for_embedding": "Hyperphagia"
+      }
+    },
+    {
+      "name": "Heat intolerance",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Increased sensitivity to heat."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Heat intolerance|HP:0002046",
+      "hpo_ids": [
+        "HP:0002046"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002046",
+        "prompt8_Phenotype": "Heat intolerance",
+        "prompt8_quote": "Increased sensitivity to heat",
+        "prompt9_original_term": "Heat intolerance",
+        "prompt9_hpo_term": "Heat intolerance",
+        "query_used_for_embedding": "Heat intolerance"
+      }
+    },
+    {
+      "name": "Intermittent diarrhea",
+      "description": "especially more-frequent bowel movements.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Changes in bowel patterns, especially more-frequent bowel movements."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Intermittent diarrhea|HP:0002254",
+      "hpo_ids": [
+        "HP:0002254"
+      ],
+      "hpo_match_score": 0.8313000202178955,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "More-frequent bowel movements",
+        "prompt8_quote": "more-frequent bowel movements",
+        "prompt9_original_term": "More-frequent bowel movements",
+        "prompt9_hpo_term": "none",
+        "query_used_for_embedding": "More-frequent bowel movements"
+      }
+    },
+    {
+      "name": "Stool soiling",
+      "description": "especially more-frequent bowel movements.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Changes in bowel patterns, especially more-frequent bowel movements."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Stool soiling|HP:0040183",
+      "hpo_ids": [
+        "HP:0040183"
+      ],
+      "hpo_match_score": 0.8215155005455017,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Changes in bowel patterns",
+        "prompt8_quote": "Changes in bowel patterns",
+        "prompt9_original_term": "Changes in bowel patterns",
+        "prompt9_hpo_term": "none",
+        "query_used_for_embedding": "Changes in bowel patterns"
+      }
+    },
+    {
+      "name": "Hyperhidrosis",
+      "description": null,
+      "importance_score": 0.65,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Sweating."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Hyperhidrosis|HP:0000975",
+      "hpo_ids": [
+        "HP:0000975"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000979",
+        "prompt8_Phenotype": "Sweating",
+        "prompt8_quote": "Sweating",
+        "prompt9_original_term": "Sweating",
+        "prompt9_hpo_term": "Hyperhidrosis",
+        "query_used_for_embedding": "Hyperhidrosis"
+      }
+    },
+    {
+      "name": "Abnormality of the menstrual cycle",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Changes in menstrual cycles."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Abnormality of the menstrual cycle|HP:0000140",
+      "hpo_ids": [
+        "HP:0000140"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000858",
+        "prompt8_Phenotype": "Abnormal menstrual cycle",
+        "prompt8_quote": "Changes in menstrual cycles",
+        "prompt9_original_term": "Abnormal menstrual cycle",
+        "prompt9_hpo_term": "Abnormality of the menstrual cycle",
+        "query_used_for_embedding": "Abnormality of the menstrual cycle"
+      }
+    },
+    {
+      "name": "Fatigue",
+      "description": null,
+      "importance_score": 0.65,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Tiredness."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Fatigue|HP:0012378",
+      "hpo_ids": [
+        "HP:0012378"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0012378",
+        "prompt8_Phenotype": "Fatigue",
+        "prompt8_quote": "Tiredness",
+        "prompt9_original_term": "Fatigue",
+        "prompt9_hpo_term": "Fatigue",
+        "query_used_for_embedding": "Fatigue"
+      }
+    },
+    {
+      "name": "Muscle weakness",
+      "description": null,
+      "importance_score": 0.65,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Muscle weakness."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Muscle weakness|HP:0001324",
+      "hpo_ids": [
+        "HP:0001324"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001324",
+        "prompt8_Phenotype": "Muscle weakness",
+        "prompt8_quote": "Muscle weakness",
+        "prompt9_original_term": "Muscle weakness",
+        "prompt9_hpo_term": "Muscle weakness",
+        "query_used_for_embedding": "Muscle weakness"
+      }
+    },
+    {
+      "name": "Sleep disturbance",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Sleep problems."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Sleep disturbance|HP:0002360",
+      "hpo_ids": [
+        "HP:0002360"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002360",
+        "prompt8_Phenotype": "Sleep problems",
+        "prompt8_quote": "Sleep problems",
+        "prompt9_original_term": "Sleep problems",
+        "prompt9_hpo_term": "Sleep disturbance",
+        "query_used_for_embedding": "Sleep disturbance"
+      }
+    },
+    {
+      "name": "Warm, moist skin",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Warm, moist skin."
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "",
+          "prompt8_Phenotype": "Warm, moist skin",
+          "prompt8_quote": "Warm, moist skin",
+          "prompt9_original_term": "Warm, moist skin",
+          "prompt9_hpo_term": "none",
+          "query_used_for_embedding": "Warm, moist skin"
+        }
+      ]
+    },
+    {
+      "name": "Thin skin",
+      "description": null,
+      "importance_score": 0.55,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Thinning skin."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Thin skin|HP:0000963",
+      "hpo_ids": [
+        "HP:0000963"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000973",
+        "prompt8_Phenotype": "Thinning skin",
+        "prompt8_quote": "Thinning skin",
+        "prompt9_original_term": "Thinning skin",
+        "prompt9_hpo_term": "Thin skin",
+        "query_used_for_embedding": "Thin skin"
+      }
+    },
+    {
+      "name": "Brittle hair",
+      "description": null,
+      "importance_score": 0.55,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Fine, brittle hair."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Brittle hair|HP:0002299",
+      "hpo_ids": [
+        "HP:0002299"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Fine, brittle hair",
+        "prompt8_quote": "Fine, brittle hair",
+        "prompt9_original_term": "Fine, brittle hair",
+        "prompt9_hpo_term": "Brittle hair",
+        "query_used_for_embedding": "Brittle hair"
+      }
+    },
+    {
+      "name": "Depression",
+      "description": null,
+      "importance_score": 0.4,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "These symptoms may include an irregular heartbeat, weight loss, depression, and feeling weak or tired during ordinary activities."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Depression|HP:0000716",
+      "hpo_ids": [
+        "HP:0000716"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000716",
+        "prompt8_Phenotype": "Depression",
+        "prompt8_quote": "Depression",
+        "prompt9_original_term": "Depression",
+        "prompt9_hpo_term": "Depression",
+        "query_used_for_embedding": "Depression"
+      }
+    },
+    {
+      "name": "Muscle weakness",
+      "description": null,
+      "importance_score": 0.4,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "feeling weak or tired during ordinary activities"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Muscle weakness|HP:0001324",
+      "hpo_ids": [
+        "HP:0001324"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001324",
+        "prompt8_Phenotype": "Weakness",
+        "prompt8_quote": "Feeling weak",
+        "prompt9_original_term": "Weakness",
+        "prompt9_hpo_term": "Muscle weakness",
+        "query_used_for_embedding": "Muscle weakness"
+      }
+    },
+    {
+      "name": "Fatigue",
+      "description": null,
+      "importance_score": 0.4,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "feeling weak or tired during ordinary activities"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Fatigue|HP:0012378",
+      "hpo_ids": [
+        "HP:0012378"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0012378",
+        "prompt8_Phenotype": "Fatigue",
+        "prompt8_quote": "tired",
+        "prompt9_original_term": "Fatigue",
+        "prompt9_hpo_term": "Fatigue",
+        "query_used_for_embedding": "Fatigue"
+      }
+    }
+  ]
+}

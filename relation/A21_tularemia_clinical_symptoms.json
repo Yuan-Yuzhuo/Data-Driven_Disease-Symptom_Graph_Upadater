@@ -1,0 +1,391 @@
+{
+  "disease_name": "tularemia",
+  "clinical_symptoms": [
+    {
+      "name": "Headache",
+      "description": "Onset of tularemia is sudden, occurring 1 to 10 (usually 2 to 4) days after exposure",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Onset of tularemia is sudden, occurring 1 to 10 (usually 2 to 4) days after exposure, with headache, chills, nausea, vomiting, fever of 39.5 to 40 ° C, and severe prostration."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Headache|HP:0002315",
+      "hpo_ids": [
+        "HP:0002315"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002315",
+        "prompt8_Phenotype": "Headache",
+        "prompt8_quote": "headache",
+        "prompt9_original_term": "Headache",
+        "prompt9_hpo_term": "Headache",
+        "query_used_for_embedding": "Headache"
+      },
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "Acute onset",
+      "description": "Onset of tularemia is sudden, occurring 1 to 10 (usually 2 to 4) days after exposure",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Onset of tularemia is sudden, occurring 1 to 10 (usually 2 to 4) days after exposure, with headache, chills, nausea, vomiting, fever of 39.5 to 40 ° C, and severe prostration."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Acute onset|HP:0011009",
+      "hpo_ids": [
+        "HP:0011009"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0011008",
+        "prompt8_Phenotype": "Sudden onset",
+        "prompt8_quote": "Onset of tularemia is sudden",
+        "prompt9_original_term": "Sudden onset",
+        "prompt9_hpo_term": "Acute onset",
+        "query_used_for_embedding": "Acute onset"
+      },
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "Fever",
+      "description": "Onset of tularemia is sudden, occurring 1 to 10 (usually 2 to 4) days after exposure",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "fever of 39.5 to 40 ° C"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Fever|HP:0001945",
+      "hpo_ids": [
+        "HP:0001945"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001945",
+        "prompt8_Phenotype": "Fever",
+        "prompt8_quote": "fever of 39.5 to 40 ° C",
+        "prompt9_original_term": "Fever",
+        "prompt9_hpo_term": "Fever",
+        "query_used_for_embedding": "Fever"
+      },
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "Prostration",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "severe prostration"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Prostration|HP:0025406",
+      "hpo_ids": [
+        "HP:0025406"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0025406",
+        "prompt8_Phenotype": "severe prostration",
+        "prompt8_quote": "severe prostration",
+        "prompt9_original_term": "severe prostration",
+        "prompt9_hpo_term": "Prostration",
+        "query_used_for_embedding": "Prostration"
+      },
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "Muscular weakness",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Extreme weakness, recurring chills, and drenching sweats develop."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Muscular weakness|HP:0001324",
+      "hpo_ids": [
+        "HP:0001324"
+      ],
+      "hpo_match_score": 0.8784662485122681,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001324",
+        "prompt8_Phenotype": "Extreme weakness",
+        "prompt8_quote": "Extreme weakness",
+        "prompt9_original_term": "Extreme weakness",
+        "prompt9_hpo_term": "Severe muscular weakness",
+        "query_used_for_embedding": "Severe muscular weakness"
+      },
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "inflamed papule",
+      "description": "appears at the site of exposure (finger, arm, eye, roof of the mouth)",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Within 24 to 48 hours, an inflamed papule appears at the site of exposure (finger, arm, eye, roof of the mouth)"
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "",
+          "prompt8_Phenotype": "Appears at the site of exposure",
+          "prompt8_quote": "appears at the site of exposure (finger, arm, eye, roof of the mouth)",
+          "prompt9_original_term": "Appears at the site of exposure",
+          "prompt9_hpo_term": "none",
+          "query_used_for_embedding": "Appears at the site of exposure"
+        }
+      ],
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "Papule",
+      "description": "appears at the site of exposure (finger, arm, eye, roof of the mouth)",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Within 24 to 48 hours, an inflamed papule appears at the site of exposure (finger, arm, eye, roof of the mouth)"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Papule|HP:0200034",
+      "hpo_ids": [
+        "HP:0200034"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0200034",
+        "prompt8_Phenotype": "Inflamed papule",
+        "prompt8_quote": "inflamed papule",
+        "prompt9_original_term": "Inflamed papule",
+        "prompt9_hpo_term": "Papule",
+        "query_used_for_embedding": "Papule"
+      },
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "ulcerates, producing a clean ulcer crater with a scanty, thin, colorless exudate",
+      "description": null,
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "The papule rapidly becomes pustular and ulcerates, producing a clean ulcer crater with a scanty, thin, colorless exudate."
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "",
+          "prompt8_Phenotype": "Scanty, thin, colorless exudate",
+          "prompt8_quote": "a scanty, thin, colorless exudate",
+          "prompt9_original_term": "Scanty, thin, colorless exudate",
+          "prompt9_hpo_term": "Serous discharge",
+          "query_used_for_embedding": "Serous discharge"
+        }
+      ],
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "Skin ulcer",
+      "description": null,
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "The papule rapidly becomes pustular and ulcerates, producing a clean ulcer crater with a scanty, thin, colorless exudate."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Skin ulcer|HP:0200042",
+      "hpo_ids": [
+        "HP:0200042"
+      ],
+      "hpo_match_score": 0.8414990901947021,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0008064",
+        "prompt8_Phenotype": "Ulceration",
+        "prompt8_quote": "ulcerates",
+        "prompt9_original_term": "Ulceration",
+        "prompt9_hpo_term": "Ulceration",
+        "query_used_for_embedding": "Ulceration"
+      },
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "Regional lymph nodes enlarge",
+      "description": "may suppurate and drain profusely",
+      "importance_score": 0.85,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Regional lymph nodes enlarge and may suppurate and drain profusely."
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "",
+          "prompt8_Phenotype": "Suppuration with profuse drainage",
+          "prompt8_quote": "suppurate and drain profusely",
+          "prompt9_original_term": "Suppuration with profuse drainage",
+          "prompt9_hpo_term": "Purulent discharge",
+          "query_used_for_embedding": "Purulent discharge"
+        }
+      ],
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "Lymphadenopathy",
+      "description": "may suppurate and drain profusely",
+      "importance_score": 0.85,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Regional lymph nodes enlarge and may suppurate and drain profusely."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Lymphadenopathy|HP:0002716",
+      "hpo_ids": [
+        "HP:0002716"
+      ],
+      "hpo_match_score": 0.9249690175056458,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002716",
+        "prompt8_Phenotype": "Regional lymphadenopathy",
+        "prompt8_quote": "Regional lymph nodes enlarge",
+        "prompt9_original_term": "Regional lymphadenopathy",
+        "prompt9_hpo_term": "Localized lymphadenopathy",
+        "query_used_for_embedding": "Localized lymphadenopathy"
+      },
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "Dry cough",
+      "description": "associated with a retrosternal burning sensation",
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "A dry, nonproductive cough is associated with a retrosternal burning sensation."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Dry cough|HP:0031246",
+      "hpo_ids": [
+        "HP:0031246"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0012735",
+        "prompt8_Phenotype": "dry, nonproductive cough",
+        "prompt8_quote": "dry, nonproductive cough",
+        "prompt9_original_term": "dry, nonproductive cough",
+        "prompt9_hpo_term": "Dry cough",
+        "query_used_for_embedding": "Dry cough"
+      },
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "Heartburn",
+      "description": "associated with a retrosternal burning sensation",
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "A dry, nonproductive cough is associated with a retrosternal burning sensation."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Heartburn|HP:0002020",
+      "hpo_ids": [
+        "HP:0002020"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002031",
+        "prompt8_Phenotype": "retrosternal burning sensation",
+        "prompt8_quote": "retrosternal burning sensation",
+        "prompt9_original_term": "retrosternal burning sensation",
+        "prompt9_hpo_term": "Heartburn",
+        "query_used_for_embedding": "Heartburn"
+      },
+      "icd10_code": "A21",
+      "data_source": "msd"
+    },
+    {
+      "name": "Splenomegaly",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Splenomegaly and perisplenitis may occur."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Splenomegaly|HP:0001744",
+      "hpo_ids": [
+        "HP:0001744"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001744",
+        "prompt8_Phenotype": "Splenomegaly",
+        "prompt8_quote": "Splenomegaly",
+        "prompt9_original_term": "Splenomegaly",
+        "prompt9_hpo_term": "Splenomegaly",
+        "query_used_for_embedding": "Splenomegaly"
+      },
+      "icd10_code": "A21",
+      "data_source": "msd"
+    }
+  ]
+}

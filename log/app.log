@@ -1,0 +1,122 @@
+2026-02-25 06:00:57,695 [INFO] lr_calculator: [multiple_myeloma] symptoms_risk.md updated (11 symptoms)
+2026-02-25 06:00:57,696 [INFO] lr_calculator: [hyperthyroidism] symptoms_risk.md updated (10 symptoms)
+2026-02-25 06:00:57,696 [INFO] lr_calculator: [lung_cancer] symptoms_risk.md updated (11 symptoms)
+2026-02-25 06:01:51,673 [INFO] lr_calculator: ============================================================
+2026-02-25 06:01:51,674 [INFO] lr_calculator: [hyperthyroidism] symptoms_risk.md updated (10 symptoms)
+2026-02-25 06:01:51,674 [INFO] lr_calculator: [lung_cancer] symptoms_risk.md updated (11 symptoms)
+2026-02-25 06:01:51,674 [INFO] lr_calculator: [multiple_myeloma] symptoms_risk.md updated (11 symptoms)
+2026-02-25 06:06:39,531 [INFO] ingestion: ============================================================
+2026-02-25 06:06:39,531 [INFO] ingestion: ingestion start  csv=/home/admin_02/THU_project_copy/dataset/data/new_data/usmle_and_derm_dataset_final_clean.csv  llm=False
+2026-02-25 06:06:39,541 [INFO] ingestion: KG loaded: 3 diseases, 26 symptoms, 32 edges
+2026-02-25 06:06:39,543 [INFO] ingestion: Loaded 34 rows from /home/admin_02/THU_project_copy/dataset/data/new_data/usmle_and_derm_dataset_final_clean.csv
+2026-02-25 06:06:39,544 [INFO] ingestion: [case_1.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,544 [INFO] ingestion: [case_2.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,544 [INFO] ingestion: [case_3.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,545 [INFO] ingestion: [case_4.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,545 [INFO] ingestion: [case_5.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,545 [INFO] ingestion: [case_6.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,546 [INFO] ingestion: [case_7.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,546 [INFO] ingestion: [case_8.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,546 [INFO] ingestion: [case_9.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,546 [INFO] ingestion: [case_10.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,547 [INFO] ingestion: [case_11.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,548 [INFO] ingestion: [case_12.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,548 [INFO] ingestion: [case_13.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,548 [INFO] ingestion: [case_14.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,549 [INFO] ingestion: [case_15.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,549 [INFO] ingestion: [case_16.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,550 [INFO] ingestion: [case_17.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,550 [INFO] ingestion: [case_18.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,550 [INFO] ingestion: [case_19.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,551 [INFO] ingestion: [case_20.0] disease=multiple_myeloma  symptoms=0
+2026-02-25 06:06:39,551 [INFO] ingestion: [case_hyper_001] disease=hyperthyroidism  symptoms=0
+2026-02-25 06:06:39,551 [INFO] ingestion: [case_hyper_002] disease=hyperthyroidism  symptoms=0
+2026-02-25 06:06:39,552 [INFO] ingestion: [case_hyper_003] disease=hyperthyroidism  symptoms=0
+2026-02-25 06:06:39,552 [INFO] ingestion: [case_hyper_004] disease=hyperthyroidism  symptoms=0
+2026-02-25 06:06:39,552 [INFO] ingestion: [case_hyper_005] disease=hyperthyroidism  symptoms=0
+2026-02-25 06:06:39,552 [INFO] ingestion: [case_hyper_006] disease=hyperthyroidism  symptoms=0
+2026-02-25 06:06:39,553 [INFO] ingestion: [case_hyper_007] disease=hyperthyroidism  symptoms=0
+2026-02-25 06:06:39,553 [INFO] ingestion: [case_lc_001] disease=lung_cancer  symptoms=0
+2026-02-25 06:06:39,553 [INFO] ingestion: [case_lc_002] disease=lung_cancer  symptoms=0
+2026-02-25 06:06:39,554 [INFO] ingestion: [case_lc_003] disease=lung_cancer  symptoms=0
+2026-02-25 06:06:39,554 [INFO] ingestion: [case_lc_004] disease=lung_cancer  symptoms=0
+2026-02-25 06:06:39,554 [INFO] ingestion: [case_lc_005] disease=lung_cancer  symptoms=0
+2026-02-25 06:06:39,554 [INFO] ingestion: [case_lc_006] disease=lung_cancer  symptoms=0
+2026-02-25 06:06:39,555 [INFO] ingestion: [case_lc_007] disease=lung_cancer  symptoms=0
+2026-02-25 06:06:39,555 [INFO] ingestion: Ingestion done: {'total': 34, 'processed': 34, 'skipped': 0, 'errors': 0}
+2026-02-25 06:06:50,028 [INFO] case_grader: ============================================================
+2026-02-25 06:06:50,028 [INFO] case_grader: case_grader start  path=/home/admin_02/THU_project_copy/dataset/data/new_data/usmle_and_derm_dataset_final_clean.csv  llm=False
+2026-02-25 06:06:50,037 [INFO] ingestion: KG loaded: 3 diseases, 26 symptoms, 32 edges
+2026-02-25 06:06:50,039 [INFO] case_grader: Grading 34 cases from /home/admin_02/THU_project_copy/dataset/data/new_data/usmle_and_derm_dataset_final_clean.csv
+2026-02-25 06:06:50,039 [INFO] case_grader: [case_1.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,040 [INFO] case_grader: [case_2.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,040 [INFO] case_grader: [case_3.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,040 [INFO] case_grader: [case_4.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,040 [INFO] case_grader: [case_5.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,041 [INFO] case_grader: [case_6.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,041 [INFO] case_grader: [case_7.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,041 [INFO] case_grader: [case_8.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,041 [INFO] case_grader: [case_9.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,041 [INFO] case_grader: [case_10.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,042 [INFO] case_grader: [case_11.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,042 [INFO] case_grader: [case_12.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,042 [INFO] case_grader: [case_13.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,042 [INFO] case_grader: [case_14.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,042 [INFO] case_grader: [case_15.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,043 [INFO] case_grader: [case_16.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,043 [INFO] case_grader: [case_17.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,043 [INFO] case_grader: [case_18.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,043 [INFO] case_grader: [case_19.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,043 [INFO] case_grader: [case_20.0] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,044 [INFO] case_grader: [case_hyper_001] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,044 [INFO] case_grader: [case_hyper_002] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,044 [INFO] case_grader: [case_hyper_003] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,044 [INFO] case_grader: [case_hyper_004] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,044 [INFO] case_grader: [case_hyper_005] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,045 [INFO] case_grader: [case_hyper_006] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,045 [INFO] case_grader: [case_hyper_007] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,045 [INFO] case_grader: [case_lc_001] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,045 [INFO] case_grader: [case_lc_002] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,045 [INFO] case_grader: [case_lc_003] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,046 [INFO] case_grader: [case_lc_004] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,046 [INFO] case_grader: [case_lc_005] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,046 [INFO] case_grader: [case_lc_006] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,046 [INFO] case_grader: [case_lc_007] grade=LOW  reasons=['no_symptoms_extracted']
+2026-02-25 06:06:50,046 [INFO] case_grader: Grading done: {'HIGH': 0, 'LOW': 34, 'UNCERTAIN': 0, 'skipped': 0}
+2026-02-25 06:07:36,268 [INFO] stats_updater: ============================================================
+2026-02-25 06:07:36,269 [INFO] stats_updater: stats_updater start  min_new_cases=1
+2026-02-25 06:07:36,269 [INFO] stats_updater: [hyperthyroidism] processing 5 new cases
+2026-02-25 06:07:36,270 [INFO] stats_updater: [hyperthyroidism] stats.json updated
+2026-02-25 06:07:36,270 [INFO] stats_updater: [lung_cancer] processing 5 new cases
+2026-02-25 06:07:36,271 [INFO] stats_updater: [lung_cancer] stats.json updated
+2026-02-25 06:07:36,271 [INFO] stats_updater: [multiple_myeloma] processing 5 new cases
+2026-02-25 06:07:36,271 [INFO] stats_updater: [multiple_myeloma] stats.json updated
+2026-02-25 06:07:36,272 [INFO] stats_updater: Global KB files saved  (total_cases=49)
+2026-02-25 06:07:36,272 [INFO] lr_calculator: [hyperthyroidism] symptoms_risk.md updated (10 symptoms)
+2026-02-25 06:07:36,272 [INFO] lr_calculator: [lung_cancer] symptoms_risk.md updated (11 symptoms)
+2026-02-25 06:07:36,272 [INFO] lr_calculator: [multiple_myeloma] symptoms_risk.md updated (11 symptoms)
+2026-02-25 06:08:28,364 [INFO] bayesian_inference: ============================================================
+2026-02-25 06:08:28,364 [INFO] bayesian_inference: bayesian_inference start  top_k=5  llm=False
+2026-02-25 06:08:28,373 [INFO] ingestion: KG loaded: 3 diseases, 26 symptoms, 32 edges
+2026-02-25 06:08:28,374 [INFO] disease_retrieval: DiseaseIndex loaded: 3 diseases, 26 unique symptom keys
+2026-02-25 06:08:28,374 [INFO] bayesian_inference: Extracted symptoms: ['bone_pain', '_tiredness', '_weight_loss', '_weakness']
+2026-02-25 06:10:10,714 [INFO] bayesian_inference: ============================================================
+2026-02-25 06:10:10,714 [INFO] bayesian_inference: bayesian_inference start  top_k=5  llm=False
+2026-02-25 06:10:10,724 [INFO] ingestion: KG loaded: 3 diseases, 26 symptoms, 32 edges
+2026-02-25 06:10:10,724 [INFO] disease_retrieval: DiseaseIndex loaded: 3 diseases, 26 unique symptom keys
+2026-02-25 06:10:10,724 [INFO] bayesian_inference: Extracted symptoms: ['bone_pain', 'tiredness', 'weight_loss', 'weakness']
+2026-02-25 06:11:01,276 [INFO] bayesian_inference: ============================================================
+2026-02-25 06:11:01,276 [INFO] bayesian_inference: bayesian_inference start  top_k=5  llm=False
+2026-02-25 06:11:01,285 [INFO] ingestion: KG loaded: 3 diseases, 26 symptoms, 32 edges
+2026-02-25 06:11:01,285 [INFO] disease_retrieval: DiseaseIndex loaded: 3 diseases, 26 unique symptom keys
+2026-02-25 06:11:01,285 [INFO] bayesian_inference: Extracted symptoms: ['cough', 'hemoptysis', 'dyspnea', 'clubbing', 'weight_loss']
+2026-02-25 06:13:09,891 [INFO] bayesian_inference: ============================================================
+2026-02-25 06:13:09,891 [INFO] bayesian_inference: bayesian_inference start  top_k=5  llm=False
+2026-02-25 06:13:09,900 [INFO] ingestion: KG loaded: 3 diseases, 26 symptoms, 32 edges
+2026-02-25 06:13:09,900 [INFO] disease_retrieval: DiseaseIndex loaded: 3 diseases, 26 unique symptom keys
+2026-02-25 06:13:09,900 [INFO] bayesian_inference: Extracted symptoms: ['palpitations', 'heat_intolerance', 'goiter', 'tremor', 'tachycardia']
+2026-02-25 06:33:05,433 [INFO] bayesian_inference: ============================================================
+2026-02-25 06:33:05,433 [INFO] bayesian_inference: bayesian_inference start  top_k=5  llm=False
+2026-02-25 06:33:05,442 [INFO] ingestion: KG loaded: 3 diseases, 26 symptoms, 32 edges
+2026-02-25 06:33:05,443 [INFO] disease_retrieval: DiseaseIndex loaded: 3 diseases, 26 unique symptom keys
+2026-02-25 06:33:05,443 [INFO] bayesian_inference: Extracted symptoms: ['bone_pain', 'tiredness', 'weight_loss', 'weakness']

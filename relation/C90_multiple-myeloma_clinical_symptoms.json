@@ -1,0 +1,369 @@
+{
+  "disease_name": "multiple-myeloma",
+  "clinical_symptoms": [
+    {
+      "name": "Bone pain",
+      "description": "especially in the spine, chest or hips.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Bone pain, especially in the spine, chest or hips."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Bone pain|HP:0002653",
+      "hpo_ids": [
+        "HP:0002653"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002653",
+        "prompt8_Phenotype": "Bone pain",
+        "prompt8_quote": "Bone pain",
+        "prompt9_original_term": "Bone pain",
+        "prompt9_hpo_term": "Bone pain",
+        "query_used_for_embedding": "Bone pain"
+      }
+    },
+    {
+      "name": "Back pain",
+      "description": "especially in the spine, chest or hips.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Bone pain, especially in the spine, chest or hips."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Back pain|HP:0003418",
+      "hpo_ids": [
+        "HP:0003418"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0003418",
+        "prompt8_Phenotype": "Bone pain in the spine",
+        "prompt8_quote": "spine, chest or hips.",
+        "prompt9_original_term": "Bone pain in the spine",
+        "prompt9_hpo_term": "Back pain",
+        "query_used_for_embedding": "Back pain"
+      }
+    },
+    {
+      "name": "Chest pain",
+      "description": "especially in the spine, chest or hips.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Bone pain, especially in the spine, chest or hips."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Chest pain|HP:0100749",
+      "hpo_ids": [
+        "HP:0100749"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0100749",
+        "prompt8_Phenotype": "Chest pain",
+        "prompt8_quote": "spine, chest or hips.",
+        "prompt9_original_term": "Chest pain",
+        "prompt9_hpo_term": "Chest pain",
+        "query_used_for_embedding": "Chest pain"
+      }
+    },
+    {
+      "name": "Hip pain",
+      "description": "especially in the spine, chest or hips.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Bone pain, especially in the spine, chest or hips."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Hip pain|HP:0030838",
+      "hpo_ids": [
+        "HP:0030838"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0003279",
+        "prompt8_Phenotype": "Hip pain",
+        "prompt8_quote": "spine, chest or hips.",
+        "prompt9_original_term": "Hip pain",
+        "prompt9_hpo_term": "Hip pain",
+        "query_used_for_embedding": "Hip pain"
+      }
+    },
+    {
+      "name": "Increased susceptibility to bacterial infections",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Infections."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Increased susceptibility to bacterial infections|HP:0002718",
+      "hpo_ids": [
+        "HP:0002718"
+      ],
+      "hpo_match_score": 0.9082150459289551,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Infections",
+        "prompt8_quote": "Infections",
+        "prompt9_original_term": "Infections",
+        "prompt9_hpo_term": "Increased susceptibility to infection",
+        "query_used_for_embedding": "Increased susceptibility to infection"
+      }
+    },
+    {
+      "name": "Confusion",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Mental fogginess or confusion."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Confusion|HP:0001289",
+      "hpo_ids": [
+        "HP:0001289"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001289",
+        "prompt8_Phenotype": "Mental fogginess or confusion",
+        "prompt8_quote": "Mental fogginess or confusion",
+        "prompt9_original_term": "Mental fogginess or confusion",
+        "prompt9_hpo_term": "Confusion",
+        "query_used_for_embedding": "Confusion"
+      }
+    },
+    {
+      "name": "Fatigue",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Tiredness."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Fatigue|HP:0012378",
+      "hpo_ids": [
+        "HP:0012378"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0012378",
+        "prompt8_Phenotype": "Tiredness",
+        "prompt8_quote": "Tiredness",
+        "prompt9_original_term": "Tiredness",
+        "prompt9_hpo_term": "Fatigue",
+        "query_used_for_embedding": "Fatigue"
+      }
+    },
+    {
+      "name": "Muscle weakness",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Weakness."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Muscle weakness|HP:0001324",
+      "hpo_ids": [
+        "HP:0001324"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0003327",
+        "prompt8_Phenotype": "Weakness",
+        "prompt8_quote": "Weakness",
+        "prompt9_original_term": "Weakness",
+        "prompt9_hpo_term": "Muscle weakness",
+        "query_used_for_embedding": "Muscle weakness"
+      }
+    },
+    {
+      "name": "Weight loss",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Weight loss."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Weight loss|HP:0001824",
+      "hpo_ids": [
+        "HP:0001824"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001824",
+        "prompt8_Phenotype": "Weight loss",
+        "prompt8_quote": "Weight loss",
+        "prompt9_original_term": "Weight loss",
+        "prompt9_hpo_term": "Weight loss",
+        "query_used_for_embedding": "Weight loss"
+      }
+    },
+    {
+      "name": "Constipation",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Constipation."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Constipation|HP:0002019",
+      "hpo_ids": [
+        "HP:0002019"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002019",
+        "prompt8_Phenotype": "Constipation",
+        "prompt8_quote": "Constipation",
+        "prompt9_original_term": "Constipation",
+        "prompt9_hpo_term": "Constipation",
+        "query_used_for_embedding": "Constipation"
+      }
+    },
+    {
+      "name": "Anorexia",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Loss of appetite."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Anorexia|HP:0002039",
+      "hpo_ids": [
+        "HP:0002039"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002039",
+        "prompt8_Phenotype": "Loss of appetite",
+        "prompt8_quote": "Loss of appetite",
+        "prompt9_original_term": "Loss of appetite",
+        "prompt9_hpo_term": "Anorexia",
+        "query_used_for_embedding": "Anorexia"
+      }
+    },
+    {
+      "name": "Nausea",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Nausea."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Nausea|HP:0002018",
+      "hpo_ids": [
+        "HP:0002018"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002018",
+        "prompt8_Phenotype": "Nausea",
+        "prompt8_quote": "Nausea",
+        "prompt9_original_term": "Nausea",
+        "prompt9_hpo_term": "Nausea",
+        "query_used_for_embedding": "Nausea"
+      }
+    },
+    {
+      "name": "Frequent urination",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Needing to urinate often."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Frequent urination|HP:0100515",
+      "hpo_ids": [
+        "HP:0100515"
+      ],
+      "hpo_match_score": 0.9183838963508606,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000016",
+        "prompt8_Phenotype": "Urinary frequency",
+        "prompt8_quote": "Needing to urinate often",
+        "prompt9_original_term": "Urinary frequency",
+        "prompt9_hpo_term": "Increased urinary frequency",
+        "query_used_for_embedding": "Increased urinary frequency"
+      }
+    },
+    {
+      "name": "Polydipsia",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Thirst."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Polydipsia|HP:0001959",
+      "hpo_ids": [
+        "HP:0001959"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001959",
+        "prompt8_Phenotype": "Thirst",
+        "prompt8_quote": "Thirst",
+        "prompt9_original_term": "Thirst",
+        "prompt9_hpo_term": "Polydipsia",
+        "query_used_for_embedding": "Polydipsia"
+      }
+    }
+  ]
+}

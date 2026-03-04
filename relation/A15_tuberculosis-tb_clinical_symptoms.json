@@ -1,0 +1,289 @@
+{
+  "disease_name": "tuberculosis-tb",
+  "clinical_symptoms": [
+    {
+      "name": "Low-grade fever",
+      "description": "Low-grade fever is common but not universally present.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "include low-grade fever and fatigue without a prominent cough.",
+          "Low-grade fever is common but not universally present."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Low-grade fever|HP:0011134",
+      "hpo_ids": [
+        "HP:0011134"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0011134",
+        "prompt8_Phenotype": "Low-grade fever",
+        "prompt8_quote": "low-grade fever",
+        "prompt9_original_term": "Low-grade fever",
+        "prompt9_hpo_term": "Low-grade fever",
+        "query_used_for_embedding": "Low-grade fever"
+      },
+      "icd10_code": "A15",
+      "data_source": "msd"
+    },
+    {
+      "name": "Fatigue",
+      "description": null,
+      "importance_score": 0.6,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "include low-grade fever and fatigue without a prominent cough.",
+          "malaise, anorexia, fatigue, and weight loss"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Fatigue|HP:0012378",
+      "hpo_ids": [
+        "HP:0012378"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0012378",
+        "prompt8_Phenotype": "Fatigue",
+        "prompt8_quote": "fatigue",
+        "prompt9_original_term": "Fatigue",
+        "prompt9_hpo_term": "Fatigue",
+        "query_used_for_embedding": "Fatigue"
+      },
+      "icd10_code": "A15",
+      "data_source": "msd"
+    },
+    {
+      "name": "Weight loss",
+      "description": "which develop gradually over several weeks",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "malaise, anorexia, fatigue, and weight loss, which develop gradually over several weeks"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Weight loss|HP:0001824",
+      "hpo_ids": [
+        "HP:0001824"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001824",
+        "prompt8_Phenotype": "Weight loss",
+        "prompt8_quote": "weight loss",
+        "prompt9_original_term": "Weight loss",
+        "prompt9_hpo_term": "Weight loss",
+        "query_used_for_embedding": "Weight loss"
+      },
+      "icd10_code": "A15",
+      "data_source": "msd"
+    },
+    {
+      "name": "chronic cough",
+      "description": "At first, it may be minimally productive of yellow or green sputum, usually when awakening in the morning, but cough may become more productive as the disease progresses.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Chronic cough is most common.",
+          "At first, it may be minimally productive of yellow or green sputum"
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "",
+          "prompt8_Phenotype": "Cough when awakening in the morning",
+          "prompt8_quote": "when awakening in the morning",
+          "prompt9_original_term": "Cough when awakening in the morning",
+          "prompt9_hpo_term": "Morning cough",
+          "query_used_for_embedding": "Morning cough"
+        }
+      ],
+      "icd10_code": "A15",
+      "data_source": "msd"
+    },
+    {
+      "name": "Chronic cough",
+      "description": "At first, it may be minimally productive of yellow or green sputum, usually when awakening in the morning, but cough may become more productive as the disease progresses.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Chronic cough is most common.",
+          "At first, it may be minimally productive of yellow or green sputum"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Chronic cough|HP:0034315",
+      "hpo_ids": [
+        "HP:0034315"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0012735",
+        "prompt8_Phenotype": "Chronic cough",
+        "prompt8_quote": "chronic cough",
+        "prompt9_original_term": "Chronic cough",
+        "prompt9_hpo_term": "Chronic cough",
+        "query_used_for_embedding": "Chronic cough"
+      },
+      "icd10_code": "A15",
+      "data_source": "msd"
+    },
+    {
+      "name": "Productive cough",
+      "description": "At first, it may be minimally productive of yellow or green sputum, usually when awakening in the morning, but cough may become more productive as the disease progresses.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Chronic cough is most common.",
+          "At first, it may be minimally productive of yellow or green sputum"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Productive cough|HP:0031245",
+      "hpo_ids": [
+        "HP:0031245"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Increasing cough productivity",
+        "prompt8_quote": "cough may become more productive",
+        "prompt9_original_term": "Increasing cough productivity",
+        "prompt9_hpo_term": "Productive cough",
+        "query_used_for_embedding": "Productive cough"
+      },
+      "icd10_code": "A15",
+      "data_source": "msd"
+    },
+    {
+      "name": "Purulent sputum",
+      "description": "At first, it may be minimally productive of yellow or green sputum, usually when awakening in the morning, but cough may become more productive as the disease progresses.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Chronic cough is most common.",
+          "At first, it may be minimally productive of yellow or green sputum"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Purulent sputum|HP:0034777",
+      "hpo_ids": [
+        "HP:0034777"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Productive cough with yellow or green sputum",
+        "prompt8_quote": "minimally productive of yellow or green sputum",
+        "prompt9_original_term": "Productive cough with yellow or green sputum",
+        "prompt9_hpo_term": "Purulent sputum",
+        "query_used_for_embedding": "Purulent sputum"
+      },
+      "icd10_code": "A15",
+      "data_source": "msd"
+    },
+    {
+      "name": "Hemoptysis",
+      "description": "Rarely, hemoptysis can develop because of cavitary TB",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Rarely, hemoptysis can develop because of cavitary TB"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Hemoptysis|HP:0002105",
+      "hpo_ids": [
+        "HP:0002105"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002105",
+        "prompt8_Phenotype": "Hemoptysis",
+        "prompt8_quote": "hemoptysis",
+        "prompt9_original_term": "Hemoptysis",
+        "prompt9_hpo_term": "Hemoptysis",
+        "query_used_for_embedding": "Hemoptysis"
+      },
+      "icd10_code": "A15",
+      "data_source": "msd"
+    },
+    {
+      "name": "Night sweats",
+      "description": "Drenching night sweats are a classic symptom but are not specific for TB.",
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Drenching night sweats are a classic symptom but are not specific for TB."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Night sweats|HP:0030166",
+      "hpo_ids": [
+        "HP:0030166"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002533",
+        "prompt8_Phenotype": "Drenching night sweats",
+        "prompt8_quote": "Drenching night sweats",
+        "prompt9_original_term": "Drenching night sweats",
+        "prompt9_hpo_term": "Night sweats",
+        "query_used_for_embedding": "Night sweats"
+      },
+      "icd10_code": "A15",
+      "data_source": "msd"
+    },
+    {
+      "name": "Dyspnea",
+      "description": "Dyspnea may result from lung parenchymal damage, spontaneous pneumothorax, or pleural TB with effusion.",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Dyspnea may result from lung parenchymal damage, spontaneous pneumothorax, or pleural TB with effusion."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Dyspnea|HP:0002094",
+      "hpo_ids": [
+        "HP:0002094"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002094",
+        "prompt8_Phenotype": "Dyspnea",
+        "prompt8_quote": "dyspnea",
+        "prompt9_original_term": "Dyspnea",
+        "prompt9_hpo_term": "Dyspnea",
+        "query_used_for_embedding": "Dyspnea"
+      },
+      "icd10_code": "A15",
+      "data_source": "msd"
+    }
+  ]
+}

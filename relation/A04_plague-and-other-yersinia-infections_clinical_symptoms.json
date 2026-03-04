@@ -1,0 +1,568 @@
+{
+  "disease_name": "plague-and-other-yersinia-infections",
+  "clinical_symptoms": [
+    {
+      "name": "Chills",
+      "description": "Onset of fever of 39.5 to 41 ° C is abrupt, often with chills.",
+      "importance_score": 0.95,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Onset of fever of 39.5 to 41 ° C is abrupt, often with chills."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Chills|HP:0025143",
+      "hpo_ids": [
+        "HP:0025143"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0025143",
+        "prompt8_Phenotype": "Chills",
+        "prompt8_quote": "often with chills.",
+        "prompt9_original_term": "Chills",
+        "prompt9_hpo_term": "Chills",
+        "query_used_for_embedding": "Chills"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Fever",
+      "description": "Onset of fever of 39.5 to 41 ° C is abrupt, often with chills.",
+      "importance_score": 0.95,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Onset of fever of 39.5 to 41 ° C is abrupt, often with chills."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Fever|HP:0001945",
+      "hpo_ids": [
+        "HP:0001945"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001945",
+        "prompt8_Phenotype": "Fever",
+        "prompt8_quote": "fever of 39.5 to 41 ° C",
+        "prompt9_original_term": "Fever",
+        "prompt9_hpo_term": "Fever",
+        "query_used_for_embedding": "Fever"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Acute onset",
+      "description": "Onset of fever of 39.5 to 41 ° C is abrupt, often with chills.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Onset of fever of 39.5 to 41 ° C is abrupt, often with chills."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Acute onset|HP:0011009",
+      "hpo_ids": [
+        "HP:0011009"
+      ],
+      "hpo_match_score": 0.9999998807907104,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0004870",
+        "prompt8_Phenotype": "Acute onset",
+        "prompt8_quote": "Onset of fever of 39.5 to 41 ° C is abrupt",
+        "prompt9_original_term": "Acute onset",
+        "prompt9_hpo_term": "Acute onset",
+        "query_used_for_embedding": "Acute onset"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Hypotension",
+      "description": "The pulse may be rapid and thready; hypotension may occur.",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "The pulse may be rapid and thready; hypotension may occur."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Hypotension|HP:0002615",
+      "hpo_ids": [
+        "HP:0002615"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002615",
+        "prompt8_Phenotype": "Hypotension",
+        "prompt8_quote": "hypotension",
+        "prompt9_original_term": "Hypotension",
+        "prompt9_hpo_term": "Hypotension",
+        "query_used_for_embedding": "Hypotension"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Tachycardia",
+      "description": "The pulse may be rapid and thready; hypotension may occur.",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "The pulse may be rapid and thready; hypotension may occur."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Tachycardia|HP:0001649",
+      "hpo_ids": [
+        "HP:0001649"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001649",
+        "prompt8_Phenotype": "Rapid pulse",
+        "prompt8_quote": "rapid",
+        "prompt9_original_term": "Rapid pulse",
+        "prompt9_hpo_term": "Tachycardia",
+        "query_used_for_embedding": "Tachycardia"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Abnormal pulse",
+      "description": "The pulse may be rapid and thready; hypotension may occur.",
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "The pulse may be rapid and thready; hypotension may occur."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Abnormal pulse|HP:0032552",
+      "hpo_ids": [
+        "HP:0032552"
+      ],
+      "hpo_match_score": 0.8291380405426025,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Thready pulse",
+        "prompt8_quote": "thready",
+        "prompt9_original_term": "Thready pulse",
+        "prompt9_hpo_term": "Thready pulse",
+        "query_used_for_embedding": "Thready pulse"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Lymphadenopathy",
+      "description": "Typically, the nodes are extremely tender and firm, surrounded by considerable edema.",
+      "importance_score": 1.0,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Lymph nodes that drain the site of inoculation by the bacteria become enlarged and tender (buboes)",
+          "Typically, the nodes are extremely tender and firm, surrounded by considerable edema."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Lymphadenopathy|HP:0002716",
+      "hpo_ids": [
+        "HP:0002716"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002716",
+        "prompt8_Phenotype": "Lymphadenopathy",
+        "prompt8_quote": "enlarged and tender (buboes)",
+        "prompt9_original_term": "Lymphadenopathy",
+        "prompt9_hpo_term": "Lymphadenopathy",
+        "query_used_for_embedding": "Lymphadenopathy"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Painful lymphadenopathy",
+      "description": "Typically, the nodes are extremely tender and firm, surrounded by considerable edema.",
+      "importance_score": 1.0,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Lymph nodes that drain the site of inoculation by the bacteria become enlarged and tender (buboes)",
+          "Typically, the nodes are extremely tender and firm, surrounded by considerable edema."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Painful lymphadenopathy|HP:0025804",
+      "hpo_ids": [
+        "HP:0025804"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002843",
+        "prompt8_Phenotype": "Tender lymph nodes",
+        "prompt8_quote": "enlarged and tender (buboes)",
+        "prompt9_original_term": "Tender lymph nodes",
+        "prompt9_hpo_term": "Painful lymphadenopathy",
+        "query_used_for_embedding": "Painful lymphadenopathy"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Edema",
+      "description": "Typically, the nodes are extremely tender and firm, surrounded by considerable edema.",
+      "importance_score": 1.0,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Lymph nodes that drain the site of inoculation by the bacteria become enlarged and tender (buboes)",
+          "Typically, the nodes are extremely tender and firm, surrounded by considerable edema."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Edema|HP:0000969",
+      "hpo_ids": [
+        "HP:0000969"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000969",
+        "prompt8_Phenotype": "Edema",
+        "prompt8_quote": "considerable edema",
+        "prompt9_original_term": "Edema",
+        "prompt9_hpo_term": "Edema",
+        "query_used_for_embedding": "Edema"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Papule",
+      "description": "A primary cutaneous lesion (papule, pustule, ulcer, or eschar) may form at the site of the flea bite.",
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "A primary cutaneous lesion (papule, pustule, ulcer, or eschar) may form at the site of the flea bite."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Papule|HP:0200034",
+      "hpo_ids": [
+        "HP:0200034"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000987",
+        "prompt8_Phenotype": "Papule",
+        "prompt8_quote": "papule",
+        "prompt9_original_term": "Papule",
+        "prompt9_hpo_term": "Papule",
+        "query_used_for_embedding": "Papule"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Pustule",
+      "description": "A primary cutaneous lesion (papule, pustule, ulcer, or eschar) may form at the site of the flea bite.",
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "A primary cutaneous lesion (papule, pustule, ulcer, or eschar) may form at the site of the flea bite."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Pustule|HP:0200039",
+      "hpo_ids": [
+        "HP:0200039"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000989",
+        "prompt8_Phenotype": "Pustule",
+        "prompt8_quote": "pustule",
+        "prompt9_original_term": "Pustule",
+        "prompt9_hpo_term": "Pustule",
+        "query_used_for_embedding": "Pustule"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Eschar",
+      "description": "A primary cutaneous lesion (papule, pustule, ulcer, or eschar) may form at the site of the flea bite.",
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "A primary cutaneous lesion (papule, pustule, ulcer, or eschar) may form at the site of the flea bite."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Eschar|HP:6000793",
+      "hpo_ids": [
+        "HP:6000793"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0030791",
+        "prompt8_Phenotype": "Eschar",
+        "prompt8_quote": "eschar",
+        "prompt9_original_term": "Eschar",
+        "prompt9_hpo_term": "Eschar",
+        "query_used_for_embedding": "Eschar"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Skin ulcer",
+      "description": "A primary cutaneous lesion (papule, pustule, ulcer, or eschar) may form at the site of the flea bite.",
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "A primary cutaneous lesion (papule, pustule, ulcer, or eschar) may form at the site of the flea bite."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Skin ulcer|HP:0200042",
+      "hpo_ids": [
+        "HP:0200042"
+      ],
+      "hpo_match_score": 0.8603866100311279,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000984",
+        "prompt8_Phenotype": "Ulcer",
+        "prompt8_quote": "ulcer",
+        "prompt9_original_term": "Ulcer",
+        "prompt9_hpo_term": "Ulcer",
+        "query_used_for_embedding": "Ulcer"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Cough",
+      "description": "Cough, not prominent initially, develops within 24 hours.",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Cough, not prominent initially, develops within 24 hours."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Cough|HP:0012735",
+      "hpo_ids": [
+        "HP:0012735"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0012735",
+        "prompt8_Phenotype": "Cough",
+        "prompt8_quote": "Cough",
+        "prompt9_original_term": "Cough",
+        "prompt9_hpo_term": "Cough",
+        "query_used_for_embedding": "Cough"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Hemoptysis",
+      "description": null,
+      "importance_score": 0.95,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Sputum is mucoid at first, rapidly develops blood specks, and then becomes uniformly pink or bright red (resembling raspberry syrup) and foamy."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Hemoptysis|HP:0002105",
+      "hpo_ids": [
+        "HP:0002105"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002105",
+        "prompt8_Phenotype": "Blood-streaked sputum",
+        "prompt8_quote": "blood specks",
+        "prompt9_original_term": "Blood-streaked sputum",
+        "prompt9_hpo_term": "Hemoptysis",
+        "query_used_for_embedding": "Hemoptysis"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Cough with mucus production",
+      "description": null,
+      "importance_score": 0.95,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Sputum is mucoid at first, rapidly develops blood specks, and then becomes uniformly pink or bright red (resembling raspberry syrup) and foamy."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Cough with mucus production|HP:0031245",
+      "hpo_ids": [
+        "HP:0031245"
+      ],
+      "hpo_match_score": 0.8533244132995605,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Mucoid sputum",
+        "prompt8_quote": "mucoid",
+        "prompt9_original_term": "Mucoid sputum",
+        "prompt9_hpo_term": "Mucoid sputum",
+        "query_used_for_embedding": "Mucoid sputum"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Abnormal sputum",
+      "description": null,
+      "importance_score": 0.95,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Sputum is mucoid at first, rapidly develops blood specks, and then becomes uniformly pink or bright red (resembling raspberry syrup) and foamy."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Abnormal sputum|HP:0032016",
+      "hpo_ids": [
+        "HP:0032016"
+      ],
+      "hpo_match_score": 0.8328898549079895,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "",
+        "prompt8_Phenotype": "Foamy sputum",
+        "prompt8_quote": "foamy",
+        "prompt9_original_term": "Foamy sputum",
+        "prompt9_hpo_term": "Frothy sputum",
+        "query_used_for_embedding": "Frothy sputum"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Abdominal pain",
+      "description": "Abdominal pain, presumably due to mesenteric lymphadenopathy, occurs in many patients ( 2 ).",
+      "importance_score": 0.85,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Abdominal pain, presumably due to mesenteric lymphadenopathy, occurs in many patients ( 2 )."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Abdominal pain|HP:0002027",
+      "hpo_ids": [
+        "HP:0002027"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002027",
+        "prompt8_Phenotype": "Abdominal pain",
+        "prompt8_quote": "Abdominal pain",
+        "prompt9_original_term": "Abdominal pain",
+        "prompt9_hpo_term": "Abdominal pain",
+        "query_used_for_embedding": "Abdominal pain"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Enlarged mesenteric lymph node",
+      "description": "Abdominal pain, presumably due to mesenteric lymphadenopathy, occurs in many patients ( 2 ).",
+      "importance_score": 0.85,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Abdominal pain, presumably due to mesenteric lymphadenopathy, occurs in many patients ( 2 )."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Enlarged mesenteric lymph node|HP:0025043",
+      "hpo_ids": [
+        "HP:0025043"
+      ],
+      "hpo_match_score": 0.9020780324935913,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0011735",
+        "prompt8_Phenotype": "Mesenteric lymphadenopathy",
+        "prompt8_quote": "mesenteric lymphadenopathy",
+        "prompt9_original_term": "Mesenteric lymphadenopathy",
+        "prompt9_hpo_term": "Mesenteric lymphadenopathy",
+        "query_used_for_embedding": "Mesenteric lymphadenopathy"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    },
+    {
+      "name": "Diarrhea",
+      "description": "Some patients present with diarrhea.",
+      "importance_score": 0.75,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Some patients present with diarrhea."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Diarrhea|HP:0002014",
+      "hpo_ids": [
+        "HP:0002014"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002014",
+        "prompt8_Phenotype": "Diarrhea",
+        "prompt8_quote": "diarrhea",
+        "prompt9_original_term": "Diarrhea",
+        "prompt9_hpo_term": "Diarrhea",
+        "query_used_for_embedding": "Diarrhea"
+      },
+      "icd10_code": "A04",
+      "data_source": "msd"
+    }
+  ]
+}

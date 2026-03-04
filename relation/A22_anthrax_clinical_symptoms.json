@@ -1,0 +1,282 @@
+{
+  "disease_name": "anthrax",
+  "clinical_symptoms": [
+    {
+      "name": "painless, pruritic, reddish brown papule",
+      "description": "begins as a painless, pruritic, reddish brown papule that forms 1 to 12 days after exposure to infective spores",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Cutaneous anthrax begins as a painless, pruritic, reddish brown papule that forms 1 to 12 days after exposure to infective spores"
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "",
+          "prompt8_Phenotype": "Painless lesion",
+          "prompt8_quote": "painless",
+          "prompt9_original_term": "Painless lesion",
+          "prompt9_hpo_term": "none",
+          "query_used_for_embedding": "Painless lesion"
+        }
+      ],
+      "icd10_code": "A22",
+      "data_source": "msd"
+    },
+    {
+      "name": "Papule",
+      "description": "begins as a painless, pruritic, reddish brown papule that forms 1 to 12 days after exposure to infective spores",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Cutaneous anthrax begins as a painless, pruritic, reddish brown papule that forms 1 to 12 days after exposure to infective spores"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Papule|HP:0200034",
+      "hpo_ids": [
+        "HP:0200034"
+      ],
+      "hpo_match_score": 1.0000001192092896,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001054",
+        "prompt8_Phenotype": "Papule",
+        "prompt8_quote": "papule",
+        "prompt9_original_term": "Papule",
+        "prompt9_hpo_term": "Papule",
+        "query_used_for_embedding": "Papule"
+      },
+      "icd10_code": "A22",
+      "data_source": "msd"
+    },
+    {
+      "name": "Pruritus",
+      "description": "begins as a painless, pruritic, reddish brown papule that forms 1 to 12 days after exposure to infective spores",
+      "importance_score": 0.9,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Cutaneous anthrax begins as a painless, pruritic, reddish brown papule that forms 1 to 12 days after exposure to infective spores"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Pruritus|HP:0000989",
+      "hpo_ids": [
+        "HP:0000989"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000989",
+        "prompt8_Phenotype": "Pruritic skin lesion",
+        "prompt8_quote": "pruritic",
+        "prompt9_original_term": "Pruritic skin lesion",
+        "prompt9_hpo_term": "Pruritus",
+        "query_used_for_embedding": "Pruritus"
+      },
+      "icd10_code": "A22",
+      "data_source": "msd"
+    },
+    {
+      "name": "black eschar",
+      "description": "formation of a black eschar (the malignant pustule)",
+      "importance_score": 0.95,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "formation of a black eschar (the malignant pustule)"
+        ],
+        "section": "Symptoms"
+      },
+      "hpo_ids": [],
+      "hpo_raw_unmatched": [
+        {
+          "prompt8_HPO_hint": "",
+          "prompt8_Phenotype": "Malignant pustule",
+          "prompt8_quote": "the malignant pustule",
+          "prompt9_original_term": "Malignant pustule",
+          "prompt9_hpo_term": "none",
+          "query_used_for_embedding": "Malignant pustule"
+        }
+      ],
+      "icd10_code": "A22",
+      "data_source": "msd"
+    },
+    {
+      "name": "Eschar",
+      "description": "formation of a black eschar (the malignant pustule)",
+      "importance_score": 0.95,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "formation of a black eschar (the malignant pustule)"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Eschar|HP:6000793",
+      "hpo_ids": [
+        "HP:6000793"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0025142",
+        "prompt8_Phenotype": "Black eschar",
+        "prompt8_quote": "black eschar",
+        "prompt9_original_term": "Black eschar",
+        "prompt9_hpo_term": "Eschar",
+        "query_used_for_embedding": "Eschar"
+      },
+      "icd10_code": "A22",
+      "data_source": "msd"
+    },
+    {
+      "name": "Fever",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Fever, nausea, vomiting, abdominal pain, and bloody diarrhea are common.",
+          "Within a few days, fever worsens"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Fever|HP:0001945",
+      "hpo_ids": [
+        "HP:0001945"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0001945",
+        "prompt8_Phenotype": "Fever",
+        "prompt8_quote": "fever",
+        "prompt9_original_term": "Fever",
+        "prompt9_hpo_term": "Fever",
+        "query_used_for_embedding": "Fever"
+      },
+      "icd10_code": "A22",
+      "data_source": "msd"
+    },
+    {
+      "name": "Abdominal pain",
+      "description": null,
+      "importance_score": 0.7,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Fever, nausea, vomiting, abdominal pain, and bloody diarrhea are common."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Abdominal pain|HP:0002027",
+      "hpo_ids": [
+        "HP:0002027"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002027",
+        "prompt8_Phenotype": "Abdominal pain",
+        "prompt8_quote": "abdominal pain",
+        "prompt9_original_term": "Abdominal pain",
+        "prompt9_hpo_term": "Abdominal pain",
+        "query_used_for_embedding": "Abdominal pain"
+      },
+      "icd10_code": "A22",
+      "data_source": "msd"
+    },
+    {
+      "name": "Bloody diarrhea",
+      "description": null,
+      "importance_score": 0.8,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "Fever, nausea, vomiting, abdominal pain, and bloody diarrhea are common."
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Bloody diarrhea|HP:0025085",
+      "hpo_ids": [
+        "HP:0025085"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002155",
+        "prompt8_Phenotype": "Bloody diarrhea",
+        "prompt8_quote": "bloody diarrhea",
+        "prompt9_original_term": "Bloody diarrhea",
+        "prompt9_hpo_term": "Bloody diarrhea",
+        "query_used_for_embedding": "Bloody diarrhea"
+      },
+      "icd10_code": "A22",
+      "data_source": "msd"
+    },
+    {
+      "name": "Respiratory distress",
+      "description": null,
+      "importance_score": 0.95,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "chest pain and severe respiratory distress develop"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Respiratory distress|HP:0002098",
+      "hpo_ids": [
+        "HP:0002098"
+      ],
+      "hpo_match_score": 0.9999999403953552,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0002098",
+        "prompt8_Phenotype": "severe respiratory distress",
+        "prompt8_quote": "severe respiratory distress",
+        "prompt9_original_term": "severe respiratory distress",
+        "prompt9_hpo_term": "Respiratory distress",
+        "query_used_for_embedding": "Respiratory distress"
+      },
+      "icd10_code": "A22",
+      "data_source": "msd"
+    },
+    {
+      "name": "Shock",
+      "description": null,
+      "importance_score": 0.95,
+      "is_gold_standard": false,
+      "source_section": "Symptoms",
+      "evidence": {
+        "quotes": [
+          "followed by cyanosis, shock, and coma"
+        ],
+        "section": "Symptoms"
+      },
+      "name_with_hpo": "Shock|HP:0031273",
+      "hpo_ids": [
+        "HP:0031273"
+      ],
+      "hpo_match_score": 1.0,
+      "hpo_raw": {
+        "prompt8_HPO_hint": "HP:0000476",
+        "prompt8_Phenotype": "Shock",
+        "prompt8_quote": "shock",
+        "prompt9_original_term": "Shock",
+        "prompt9_hpo_term": "Shock",
+        "query_used_for_embedding": "Shock"
+      },
+      "icd10_code": "A22",
+      "data_source": "msd"
+    }
+  ]
+}
